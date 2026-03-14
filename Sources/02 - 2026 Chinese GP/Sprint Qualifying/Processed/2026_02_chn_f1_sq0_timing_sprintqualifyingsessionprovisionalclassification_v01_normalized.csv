@@ -1,0 +1,22 @@
+position,car_no,driver,team,q1_time,q1_laps,percent,q1_time_of_day,q2_time,q2_laps,q2_time_of_day,q3_time,q3_laps,q3_time_of_day
+1,63,George RUSSELL,Mercedes-AMG PETRONAS F1 Team,1:33.030,3,100.000,15:37:12,1:32.241,5,15:54:55,1:31.520,5,16:09:49
+2,12,Kimi ANTONELLI,Mercedes-AMG PETRONAS F1 Team,1:33.455,3,100.456,15:37:08,1:32.291,5,15:58:26,1:31.809,5,16:13:18
+3,1,Lando NORRIS,McLaren Mastercard F1 Team,1:33.783,4,100.809,15:37:01,1:33.086,6,15:58:21,1:32.141,3,16:14:19
+4,44,Lewis HAMILTON,Scuderia Ferrari HP,1:33.148,5,100.126,15:38:40,1:33.042,5,15:58:02,1:32.161,5,16:10:19
+5,81,Oscar PIASTRI,McLaren Mastercard F1 Team,1:33.813,4,100.841,15:36:49,1:33.038,6,15:58:14,1:32.224,3,16:14:31
+6,16,Charles LECLERC,Scuderia Ferrari HP,1:33.194,7,100.176,15:42:05,1:32.602,4,15:54:10,1:32.528,5,16:13:43
+7,10,Pierre GASLY,BWT Alpine F1 Team,1:33.970,6,101.010,15:42:01,1:33.405,6,15:58:51,1:32.888,3,16:14:12
+8,3,Max VERSTAPPEN,Oracle Red Bull Racing,1:34.170,7,101.225,15:41:06,1:33.564,5,15:53:36,1:33.254,5,16:10:00
+9,87,Oliver BEARMAN,TGR Haas F1 Team,1:34.280,7,101.343,15:35:55,1:33.501,6,15:58:37,1:33.409,3,16:14:25
+10,6,Isack HADJAR,Oracle Red Bull Racing,1:34.447,7,101.523,15:33:40,1:33.620,5,15:53:29,1:33.723,3,16:14:45
+11,27,Nico HULKENBERG,Audi Revolut F1 Team,1:33.997,8,101.039,15:35:32,1:33.635,6,15:54:26,,,
+12,31,Esteban OCON,TGR Haas F1 Team,1:34.087,7,101.136,15:41:30,1:33.639,6,15:53:58,,,
+13,30,Liam LAWSON,Visa Cash App Racing Bulls F1 Team,1:34.110,7,101.160,15:41:41,1:33.714,6,15:59:17,,,
+14,5,Gabriel BORTOLETO,Audi Revolut F1 Team,1:34.291,8,101.355,15:42:56,1:33.774,6,15:54:51,,,
+15,41,Arvid LINDBLAD,Visa Cash App Racing Bulls F1 Team,1:34.495,7,101.574,15:41:48,1:34.048,6,15:53:43,,,
+16,43,Franco COLAPINTO,BWT Alpine F1 Team,1:34.592,6,101.679,15:42:12,1:34.327,6,15:59:05,,,
+17,55,Carlos SAINZ,Atlassian Williams F1 Team,1:34.761,6,101.860,15:42:21,,,,,,
+18,23,Alexander ALBON,Atlassian Williams F1 Team,1:35.305,6,102.445,15:38:38,,,,,,
+19,14,Fernando ALONSO,Aston Martin Aramco F1 Team,1:35.581,5,102.742,15:41:24,,,,,,
+20,18,Lance STROLL,Aston Martin Aramco F1 Team,1:36.151,7,103.354,15:41:55,,,,,,
+21,77,Valtteri BOTTAS,Cadillac Formula 1 Team,1:37.378,8,104.673,15:42:42,,,,,,

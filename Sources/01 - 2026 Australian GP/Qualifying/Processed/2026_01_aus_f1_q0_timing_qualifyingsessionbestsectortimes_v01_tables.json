@@ -1,0 +1,342 @@
+{
+  "tables": [
+    {
+      "page": 1,
+      "table_index": 1,
+      "row_count": 19,
+      "column_count": 4,
+      "rows": [
+        [
+          "1",
+          "63",
+          "George RUSSELL",
+          "27.498"
+        ],
+        [
+          "2",
+          "12",
+          "Kimi ANTONELLI",
+          "27.556"
+        ],
+        [
+          "3",
+          "16",
+          "Charles LECLERC",
+          "27.679"
+        ],
+        [
+          "4",
+          "44",
+          "Lewis HAMILTON",
+          "27.696"
+        ],
+        [
+          "5",
+          "81",
+          "Oscar PIASTRI",
+          "27.737"
+        ],
+        [
+          "6",
+          "6",
+          "Isack HADJAR",
+          "27.747"
+        ],
+        [
+          "7",
+          "1",
+          "Lando NORRIS",
+          "27.754"
+        ],
+        [
+          "8",
+          "41",
+          "Arvid LINDBLAD",
+          "28.023"
+        ],
+        [
+          "9",
+          "30",
+          "Liam LAWSON",
+          "28.198"
+        ],
+        [
+          "10",
+          "5",
+          "Gabriel BORTOLETO",
+          "28.263"
+        ],
+        [
+          "11",
+          "10",
+          "Pierre GASLY",
+          "28.283"
+        ],
+        [
+          "12",
+          "23",
+          "Alexander ALBON",
+          "28.292"
+        ],
+        [
+          "13",
+          "43",
+          "Franco COLAPINTO",
+          "28.489"
+        ],
+        [
+          "14",
+          "87",
+          "Oliver BEARMAN",
+          "28.492"
+        ],
+        [
+          "15",
+          "31",
+          "Esteban OCON",
+          "28.499"
+        ],
+        [
+          "16",
+          "27",
+          "Nico HULKENBERG",
+          "28.577"
+        ],
+        [
+          "17",
+          "14",
+          "Fernando ALONSO",
+          "28.797"
+        ],
+        [
+          "18",
+          "11",
+          "Sergio PEREZ",
+          "29.138"
+        ],
+        [
+          "19",
+          "77",
+          "Valtteri BOTTAS",
+          "29.198"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "table_index": 2,
+      "row_count": 20,
+      "column_count": 3,
+      "rows": [
+        [
+          "63",
+          "George RUSSELL",
+          "17.284"
+        ],
+        [
+          "41",
+          "Arvid LINDBLAD",
+          "17.312"
+        ],
+        [
+          "30",
+          "Liam LAWSON",
+          "17.360"
+        ],
+        [
+          "27",
+          "Nico HULKENBERG",
+          "17.405"
+        ],
+        [
+          "87",
+          "Oliver BEARMAN",
+          "17.407"
+        ],
+        [
+          "5",
+          "Gabriel BORTOLETO",
+          "17.418"
+        ],
+        [
+          "12",
+          "Kimi ANTONELLI",
+          "17.440"
+        ],
+        [
+          "6",
+          "Isack HADJAR",
+          "17.453"
+        ],
+        [
+          "31",
+          "Esteban OCON",
+          "17.469"
+        ],
+        [
+          "16",
+          "Charles LECLERC",
+          "17.505"
+        ],
+        [
+          "81",
+          "Oscar PIASTRI",
+          "17.537"
+        ],
+        [
+          "10",
+          "Pierre GASLY",
+          "17.557"
+        ],
+        [
+          "1",
+          "Lando NORRIS",
+          "17.568"
+        ],
+        [
+          "44",
+          "Lewis HAMILTON",
+          "17.570"
+        ],
+        [
+          "43",
+          "Franco COLAPINTO",
+          "17.621"
+        ],
+        [
+          "23",
+          "Alexander ALBON",
+          "17.670"
+        ],
+        [
+          "11",
+          "Sergio PEREZ",
+          "17.819"
+        ],
+        [
+          "77",
+          "Valtteri BOTTAS",
+          "17.949"
+        ],
+        [
+          "14",
+          "Fernando ALONSO",
+          "18.047"
+        ],
+        [
+          "3",
+          "Max VERSTAPPEN",
+          "19.065"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "table_index": 3,
+      "row_count": 20,
+      "column_count": 3,
+      "rows": [
+        [
+          "63",
+          "George RUSSELL",
+          "33.736"
+        ],
+        [
+          "12",
+          "Kimi ANTONELLI",
+          "33.815"
+        ],
+        [
+          "81",
+          "Oscar PIASTRI",
+          "33.988"
+        ],
+        [
+          "6",
+          "Isack HADJAR",
+          "34.036"
+        ],
+        [
+          "16",
+          "Charles LECLERC",
+          "34.061"
+        ],
+        [
+          "1",
+          "Lando NORRIS",
+          "34.077"
+        ],
+        [
+          "44",
+          "Lewis HAMILTON",
+          "34.152"
+        ],
+        [
+          "27",
+          "Nico HULKENBERG",
+          "34.311"
+        ],
+        [
+          "30",
+          "Liam LAWSON",
+          "34.352"
+        ],
+        [
+          "87",
+          "Oliver BEARMAN",
+          "34.380"
+        ],
+        [
+          "41",
+          "Arvid LINDBLAD",
+          "34.418"
+        ],
+        [
+          "31",
+          "Esteban OCON",
+          "34.489"
+        ],
+        [
+          "5",
+          "Gabriel BORTOLETO",
+          "34.531"
+        ],
+        [
+          "10",
+          "Pierre GASLY",
+          "34.605"
+        ],
+        [
+          "43",
+          "Franco COLAPINTO",
+          "34.874"
+        ],
+        [
+          "23",
+          "Alexander ALBON",
+          "34.909"
+        ],
+        [
+          "14",
+          "Fernando ALONSO",
+          "35.125"
+        ],
+        [
+          "11",
+          "Sergio PEREZ",
+          "35.648"
+        ],
+        [
+          "77",
+          "Valtteri BOTTAS",
+          "35.978"
+        ],
+        [
+          "3",
+          "Max VERSTAPPEN",
+          "41.531"
+        ]
+      ]
+    }
+  ]
+}

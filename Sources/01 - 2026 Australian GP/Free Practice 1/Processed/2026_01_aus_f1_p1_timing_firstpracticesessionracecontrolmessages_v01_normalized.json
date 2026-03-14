@@ -1,0 +1,173 @@
+{
+  "kind": "race_control_messages",
+  "rows": [
+    {
+      "time": "11:32",
+      "message": "AIR TEMPERATURE 1 HOUR BEFORE F1 FREE PRACTICE 1 = 19.9 DEGREES"
+    },
+    {
+      "time": "12:15",
+      "message": "RISK OF RAIN FOR F1 FREE PRACTICE 1 IS 0%"
+    },
+    {
+      "time": "12:16",
+      "message": "PINK HEAD PADDING MATERIAL MUST BE USED"
+    },
+    {
+      "time": "12:18",
+      "message": "YELLOW IN TRACK SECTOR 8"
+    },
+    {
+      "time": "12:19",
+      "message": "CLEAR IN TRACK SECTOR 8"
+    },
+    {
+      "time": "12:19",
+      "message": "YELLOW IN TRACK SECTOR 9"
+    },
+    {
+      "time": "12:19",
+      "message": "CLEAR IN TRACK SECTOR 9"
+    },
+    {
+      "time": "12:19",
+      "message": "DOUBLE YELLOW IN TRACK SECTOR 9"
+    },
+    {
+      "time": "12:19",
+      "message": "CLEAR IN TRACK SECTOR 9"
+    },
+    {
+      "time": "12:30",
+      "message": "GREEN LIGHT - PIT EXIT OPEN"
+    },
+    {
+      "time": "12:32",
+      "message": "YELLOW IN TRACK SECTOR 1"
+    },
+    {
+      "time": "12:33",
+      "message": "VSC DEPLOYED"
+    },
+    {
+      "time": "12:33",
+      "message": "DOUBLE YELLOW IN TRACK SECTOR 1"
+    },
+    {
+      "time": "12:34",
+      "message": "YELLOW IN TRACK SECTOR 1"
+    },
+    {
+      "time": "12:34",
+      "message": "VSC ENDING"
+    },
+    {
+      "time": "12:34",
+      "message": "CLEAR IN TRACK SECTOR 1"
+    },
+    {
+      "time": "12:34",
+      "message": "TRACK CLEAR"
+    },
+    {
+      "time": "12:34",
+      "message": "OVERTAKE ENABLED"
+    },
+    {
+      "time": "12:38",
+      "message": "CAR 5 (BOR) LAP DELETED - TRACK LIMITS AT TURN 10 LAP 2 12:33:11 (PIT)"
+    },
+    {
+      "time": "12:40",
+      "message": "CAR 63 (RUS) TIME 1:58.425 DELETED - TRACK LIMITS AT TURN 9 LAP 5 12:38:18"
+    },
+    {
+      "time": "12:44",
+      "message": "CAR 3 (VER) TIME 2:30.978 DELETED - TRACK LIMITS AT TURN 4 LAP 6 12:38:29"
+    },
+    {
+      "time": "12:47",
+      "message": "CAR 12 (ANT) TIME 2:18.477 DELETED - TRACK LIMITS AT TURN 4 LAP 9 12:45:13"
+    },
+    {
+      "time": "12:54",
+      "message": "CAR 31 (OCO) TIME 1:53.563 DELETED - TRACK LIMITS AT TURN 10 LAP 13 12:51:46"
+    },
+    {
+      "time": "12:56",
+      "message": "CAR 55 (SAI) TIME 1:32.482 DELETED - TRACK LIMITS AT TURN 10 LAP 11 12:55:23"
+    },
+    {
+      "time": "12:57",
+      "message": "CAR 43 (COL) LAP DELETED - TRACK LIMITS AT TURN 3 LAP 12 12:55:31 (PIT)"
+    },
+    {
+      "time": "13:02",
+      "message": "CAR 55 (SAI) TIME 1:23.141 DELETED - TRACK LIMITS AT TURN 12 LAP 15 13:01:56"
+    },
+    {
+      "time": "13:13",
+      "message": "CAR 6 (HAD) LAP DELETED - TRACK LIMITS AT TURN 2 LAP 18 13:11:21 (PIT)"
+    },
+    {
+      "time": "13:16",
+      "message": "CAR 87 (BEA) LAP DELETED - TRACK LIMITS AT TURN 3 LAP 20 13:14:51 (PIT)"
+    },
+    {
+      "time": "13:16",
+      "message": "CAR 44 (HAM) TIME 1:43.234 DELETED - TRACK LIMITS AT TURN 3 LAP 23 13:14:58"
+    },
+    {
+      "time": "13:17",
+      "message": "YELLOW IN TRACK SECTOR 15"
+    },
+    {
+      "time": "13:18",
+      "message": "VSC DEPLOYED"
+    },
+    {
+      "time": "13:19",
+      "message": "DOUBLE YELLOW IN TRACK SECTOR 15"
+    },
+    {
+      "time": "13:19",
+      "message": "MARSHALS ON TRACK AT TURN 10"
+    },
+    {
+      "time": "13:19",
+      "message": "CLEAR IN TRACK SECTOR 15"
+    },
+    {
+      "time": "13:21",
+      "message": "CLEAR IN TRACK SECTOR 15"
+    },
+    {
+      "time": "13:21",
+      "message": "VSC ENDING"
+    },
+    {
+      "time": "13:21",
+      "message": "TRACK CLEAR"
+    },
+    {
+      "time": "13:21",
+      "message": "OVERTAKE ENABLED"
+    },
+    {
+      "time": "13:25",
+      "message": "CAR 11 (PER) LAP DELETED - TRACK LIMITS AT TURN 4 LAP 15 13:23:35 (PIT)"
+    },
+    {
+      "time": "13:28",
+      "message": "CAR 87 (BEA) TIME 2:27.404 DELETED - TRACK LIMITS AT TURN 9 LAP 23 13:27:24"
+    },
+    {
+      "time": "13:30",
+      "message": "CHEQUERED FLAG"
+    },
+    {
+      "time": "13:30",
+      "message": "FIRST CAR TO TAKE THE FLAG - CAR 87 (BEA)"
+    }
+  ]
+}

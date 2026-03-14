@@ -1,0 +1,14 @@
+{
+  "session": "FIA Communications",
+  "processed_files": 1,
+  "items": [
+    {
+      "source_file": "f1-2026-australian-gp-schedule-press-conferences.html",
+      "source_type": "html",
+      "text_file": "f1_2026_australian_gp_schedule_press_conferences.txt",
+      "normalized_json": "f1_2026_australian_gp_schedule_press_conferences_normalized.json",
+      "title": "F1 - 2026 Australian GP Schedule of Press Conferences | Federation Internationale de l'Automobile",
+      "article_title": "F1 - 2026 Australian GP Schedule of Press Conferences"
+    }
+  ]
+}

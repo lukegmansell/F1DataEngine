@@ -1,0 +1,425 @@
+{
+  "kind": "best_sector_times",
+  "rows": [
+    {
+      "rank": "1",
+      "sector": "sector_1",
+      "car_no": "63",
+      "driver": "George RUSSELL",
+      "time": "27.726"
+    },
+    {
+      "rank": "1",
+      "sector": "sector_2",
+      "car_no": "63",
+      "driver": "George RUSSELL",
+      "time": "17.276"
+    },
+    {
+      "rank": "1",
+      "sector": "sector_3",
+      "car_no": "63",
+      "driver": "George RUSSELL",
+      "time": "34.007"
+    },
+    {
+      "rank": "2",
+      "sector": "sector_1",
+      "car_no": "16",
+      "driver": "Charles LECLERC",
+      "time": "27.786"
+    },
+    {
+      "rank": "2",
+      "sector": "sector_2",
+      "car_no": "5",
+      "driver": "Gabriel BORTOLETO",
+      "time": "17.411"
+    },
+    {
+      "rank": "2",
+      "sector": "sector_3",
+      "car_no": "16",
+      "driver": "Charles LECLERC",
+      "time": "34.209"
+    },
+    {
+      "rank": "3",
+      "sector": "sector_1",
+      "car_no": "3",
+      "driver": "Max VERSTAPPEN",
+      "time": "27.798"
+    },
+    {
+      "rank": "3",
+      "sector": "sector_2",
+      "car_no": "44",
+      "driver": "Lewis HAMILTON",
+      "time": "17.431"
+    },
+    {
+      "rank": "3",
+      "sector": "sector_3",
+      "car_no": "81",
+      "driver": "Oscar PIASTRI",
+      "time": "34.212"
+    },
+    {
+      "rank": "4",
+      "sector": "sector_1",
+      "car_no": "44",
+      "driver": "Lewis HAMILTON",
+      "time": "27.957"
+    },
+    {
+      "rank": "4",
+      "sector": "sector_2",
+      "car_no": "12",
+      "driver": "Kimi ANTONELLI",
+      "time": "17.523"
+    },
+    {
+      "rank": "4",
+      "sector": "sector_3",
+      "car_no": "44",
+      "driver": "Lewis HAMILTON",
+      "time": "34.228"
+    },
+    {
+      "rank": "5",
+      "sector": "sector_1",
+      "car_no": "6",
+      "driver": "Isack HADJAR",
+      "time": "28.097"
+    },
+    {
+      "rank": "5",
+      "sector": "sector_2",
+      "car_no": "16",
+      "driver": "Charles LECLERC",
+      "time": "17.540"
+    },
+    {
+      "rank": "5",
+      "sector": "sector_3",
+      "car_no": "6",
+      "driver": "Isack HADJAR",
+      "time": "34.315"
+    },
+    {
+      "rank": "6",
+      "sector": "sector_1",
+      "car_no": "81",
+      "driver": "Oscar PIASTRI",
+      "time": "28.121"
+    },
+    {
+      "rank": "6",
+      "sector": "sector_2",
+      "car_no": "30",
+      "driver": "Liam LAWSON",
+      "time": "17.554"
+    },
+    {
+      "rank": "6",
+      "sector": "sector_3",
+      "car_no": "1",
+      "driver": "Lando NORRIS",
+      "time": "34.435"
+    },
+    {
+      "rank": "7",
+      "sector": "sector_1",
+      "car_no": "1",
+      "driver": "Lando NORRIS",
+      "time": "28.224"
+    },
+    {
+      "rank": "7",
+      "sector": "sector_2",
+      "car_no": "81",
+      "driver": "Oscar PIASTRI",
+      "time": "17.565"
+    },
+    {
+      "rank": "7",
+      "sector": "sector_3",
+      "car_no": "3",
+      "driver": "Max VERSTAPPEN",
+      "time": "34.497"
+    },
+    {
+      "rank": "8",
+      "sector": "sector_1",
+      "car_no": "12",
+      "driver": "Kimi ANTONELLI",
+      "time": "28.230"
+    },
+    {
+      "rank": "8",
+      "sector": "sector_2",
+      "car_no": "87",
+      "driver": "Oliver BEARMAN",
+      "time": "17.567"
+    },
+    {
+      "rank": "8",
+      "sector": "sector_3",
+      "car_no": "12",
+      "driver": "Kimi ANTONELLI",
+      "time": "34.512"
+    },
+    {
+      "rank": "9",
+      "sector": "sector_1",
+      "car_no": "27",
+      "driver": "Nico HULKENBERG",
+      "time": "28.381"
+    },
+    {
+      "rank": "9",
+      "sector": "sector_2",
+      "car_no": "41",
+      "driver": "Arvid LINDBLAD",
+      "time": "17.579"
+    },
+    {
+      "rank": "9",
+      "sector": "sector_3",
+      "car_no": "87",
+      "driver": "Oliver BEARMAN",
+      "time": "34.515"
+    },
+    {
+      "rank": "10",
+      "sector": "sector_1",
+      "car_no": "5",
+      "driver": "Gabriel BORTOLETO",
+      "time": "28.420"
+    },
+    {
+      "rank": "10",
+      "sector": "sector_2",
+      "car_no": "27",
+      "driver": "Nico HULKENBERG",
+      "time": "17.592"
+    },
+    {
+      "rank": "10",
+      "sector": "sector_3",
+      "car_no": "5",
+      "driver": "Gabriel BORTOLETO",
+      "time": "34.534"
+    },
+    {
+      "rank": "11",
+      "sector": "sector_1",
+      "car_no": "30",
+      "driver": "Liam LAWSON",
+      "time": "28.431"
+    },
+    {
+      "rank": "11",
+      "sector": "sector_2",
+      "car_no": "6",
+      "driver": "Isack HADJAR",
+      "time": "17.632"
+    },
+    {
+      "rank": "11",
+      "sector": "sector_3",
+      "car_no": "41",
+      "driver": "Arvid LINDBLAD",
+      "time": "34.625"
+    },
+    {
+      "rank": "12",
+      "sector": "sector_1",
+      "car_no": "10",
+      "driver": "Pierre GASLY",
+      "time": "28.456"
+    },
+    {
+      "rank": "12",
+      "sector": "sector_2",
+      "car_no": "31",
+      "driver": "Esteban OCON",
+      "time": "17.645"
+    },
+    {
+      "rank": "12",
+      "sector": "sector_3",
+      "car_no": "31",
+      "driver": "Esteban OCON",
+      "time": "34.695"
+    },
+    {
+      "rank": "13",
+      "sector": "sector_1",
+      "car_no": "41",
+      "driver": "Arvid LINDBLAD",
+      "time": "28.598"
+    },
+    {
+      "rank": "13",
+      "sector": "sector_2",
+      "car_no": "3",
+      "driver": "Max VERSTAPPEN",
+      "time": "17.671"
+    },
+    {
+      "rank": "13",
+      "sector": "sector_3",
+      "car_no": "30",
+      "driver": "Liam LAWSON",
+      "time": "34.713"
+    },
+    {
+      "rank": "14",
+      "sector": "sector_1",
+      "car_no": "31",
+      "driver": "Esteban OCON",
+      "time": "28.643"
+    },
+    {
+      "rank": "14",
+      "sector": "sector_2",
+      "car_no": "43",
+      "driver": "Franco COLAPINTO",
+      "time": "17.739"
+    },
+    {
+      "rank": "14",
+      "sector": "sector_3",
+      "car_no": "27",
+      "driver": "Nico HULKENBERG",
+      "time": "34.768"
+    },
+    {
+      "rank": "15",
+      "sector": "sector_1",
+      "car_no": "43",
+      "driver": "Franco COLAPINTO",
+      "time": "28.684"
+    },
+    {
+      "rank": "15",
+      "sector": "sector_2",
+      "car_no": "10",
+      "driver": "Pierre GASLY",
+      "time": "17.750"
+    },
+    {
+      "rank": "15",
+      "sector": "sector_3",
+      "car_no": "10",
+      "driver": "Pierre GASLY",
+      "time": "34.865"
+    },
+    {
+      "rank": "16",
+      "sector": "sector_1",
+      "car_no": "87",
+      "driver": "Oliver BEARMAN",
+      "time": "28.696"
+    },
+    {
+      "rank": "16",
+      "sector": "sector_2",
+      "car_no": "1",
+      "driver": "Lando NORRIS",
+      "time": "17.784"
+    },
+    {
+      "rank": "16",
+      "sector": "sector_3",
+      "car_no": "43",
+      "driver": "Franco COLAPINTO",
+      "time": "34.990"
+    },
+    {
+      "rank": "17",
+      "sector": "sector_1",
+      "car_no": "23",
+      "driver": "Alexander ALBON",
+      "time": "28.869"
+    },
+    {
+      "rank": "17",
+      "sector": "sector_2",
+      "car_no": "23",
+      "driver": "Alexander ALBON",
+      "time": "17.800"
+    },
+    {
+      "rank": "17",
+      "sector": "sector_3",
+      "car_no": "23",
+      "driver": "Alexander ALBON",
+      "time": "34.995"
+    },
+    {
+      "rank": "18",
+      "sector": "sector_1",
+      "car_no": "14",
+      "driver": "Fernando ALONSO",
+      "time": "29.185"
+    },
+    {
+      "rank": "18",
+      "sector": "sector_2",
+      "car_no": "77",
+      "driver": "Valtteri BOTTAS",
+      "time": "18.109"
+    },
+    {
+      "rank": "18",
+      "sector": "sector_3",
+      "car_no": "14",
+      "driver": "Fernando ALONSO",
+      "time": "35.330"
+    },
+    {
+      "rank": "19",
+      "sector": "sector_1",
+      "car_no": "77",
+      "driver": "Valtteri BOTTAS",
+      "time": "29.481"
+    },
+    {
+      "rank": "19",
+      "sector": "sector_2",
+      "car_no": "11",
+      "driver": "Sergio PEREZ",
+      "time": "18.150"
+    },
+    {
+      "rank": "19",
+      "sector": "sector_3",
+      "car_no": "77",
+      "driver": "Valtteri BOTTAS",
+      "time": "35.796"
+    },
+    {
+      "rank": "20",
+      "sector": "sector_1",
+      "car_no": "11",
+      "driver": "Sergio PEREZ",
+      "time": "29.862"
+    },
+    {
+      "rank": "20",
+      "sector": "sector_2",
+      "car_no": "14",
+      "driver": "Fernando ALONSO",
+      "time": "18.176"
+    },
+    {
+      "rank": "20",
+      "sector": "sector_3",
+      "car_no": "11",
+      "driver": "Sergio PEREZ",
+      "time": "36.367"
+    }
+  ]
+}

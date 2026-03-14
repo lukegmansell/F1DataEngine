@@ -1,0 +1,169 @@
+{
+  "kind": "race_control_messages",
+  "rows": [
+    {
+      "time": "10:15",
+      "message": "LIGHT BLUE HEAD PADDING MATERIAL MUST BE USED"
+    },
+    {
+      "time": "10:30",
+      "message": "GREEN LIGHT - PIT EXIT OPEN"
+    },
+    {
+      "time": "10:33",
+      "message": "INCIDENT INVOLVING CAR 6 (HAD) NOTED - FAILING TO FOLLOW RACE DIRECTORS INSTRUCTIONS \ufffd PRACTICE START INFRINGEMENT"
+    },
+    {
+      "time": "10:35",
+      "message": "PIT EXIT CLOSED"
+    },
+    {
+      "time": "10:35",
+      "message": "FIA STEWARDS: INCIDENT INVOLVING CAR 6 (HAD) WILL BE INVESTIGATED AFTER THE SPRINT - FAILING TO FOLLOW RACE DIRECTORS"
+    },
+    {
+      "time": "10:36",
+      "message": "YELLOW IN TRACK SECTOR 8"
+    },
+    {
+      "time": "10:36",
+      "message": "DOUBLE YELLOW IN TRACK SECTOR 8"
+    },
+    {
+      "time": "10:36",
+      "message": "CLEAR IN TRACK SECTOR 8"
+    },
+    {
+      "time": "10:37",
+      "message": "DOUBLE YELLOW IN TRACK SECTOR 8"
+    },
+    {
+      "time": "10:37",
+      "message": "DOUBLE YELLOW IN TRACK SECTOR 6"
+    },
+    {
+      "time": "10:37",
+      "message": "CLEAR IN TRACK SECTOR 6"
+    },
+    {
+      "time": "10:37",
+      "message": "CLEAR IN TRACK SECTOR 8"
+    },
+    {
+      "time": "10:38",
+      "message": "INCIDENT INVOLVING CAR 10 (GAS) NOTED - UNSAFE CONDITION"
+    },
+    {
+      "time": "10:38",
+      "message": "FIA STEWARDS: INCIDENT INVOLVING CAR 10 (GAS) WILL BE INVESTIGATED AFTER THE SPRINT - UNSAFE CONDITION"
+    },
+    {
+      "time": "10:45",
+      "message": "RISK OF RAIN FOR THE F1 SPRINT IS 0%"
+    },
+    {
+      "time": "10:57",
+      "message": "OVERTAKE DISABLED"
+    },
+    {
+      "time": "11:03",
+      "message": "GREEN LIGHT - PIT EXIT OPEN"
+    },
+    {
+      "time": "11:05",
+      "message": "DOUBLE YELLOW IN TRACK SECTOR 13"
+    },
+    {
+      "time": "11:05",
+      "message": "CLEAR IN TRACK SECTOR 13"
+    },
+    {
+      "time": "11:05",
+      "message": "OVERTAKE ENABLED"
+    },
+    {
+      "time": "11:06",
+      "message": "TURN 6 INCIDENT INVOLVING CARS 6 (HAD) AND 12 (ANT) NOTED - CAUSING A COLLISION"
+    },
+    {
+      "time": "11:06",
+      "message": "FIA STEWARDS: TURN 6 INCIDENT INVOLVING CARS 6 (HAD) AND 12 (ANT) UNDER INVESTIGATION - CAUSING A COLLISION"
+    },
+    {
+      "time": "11:11",
+      "message": "TRACK SURFACE SLIPPERY IN TRACK SECTOR 12"
+    },
+    {
+      "time": "11:12",
+      "message": "CLEAR IN TRACK SECTOR 12"
+    },
+    {
+      "time": "11:14",
+      "message": "FIA STEWARDS: 10 SECOND TIME PENALTY FOR CAR 12 (ANT) - CAUSING A COLLISION"
+    },
+    {
+      "time": "11:24",
+      "message": "YELLOW IN TRACK SECTOR 1"
+    },
+    {
+      "time": "11:24",
+      "message": "SAFETY CAR DEPLOYED"
+    },
+    {
+      "time": "11:26",
+      "message": "RECOVERY VEHICLE ON TRACK AT TURN 1"
+    },
+    {
+      "time": "11:26",
+      "message": "DOUBLE YELLOW IN TRACK SECTOR 1"
+    },
+    {
+      "time": "11:28",
+      "message": "CAR 3 (VER) LAP DELETED - TRACK LIMITS AT TURN 6 LAP 13 11:24:28 (PIT)"
+    },
+    {
+      "time": "11:28",
+      "message": "FIA STEWARDS: PENALTY SERVED - 10 SECOND TIME PENALTY FOR CAR 12 (ANT) - CAUSING A COLLISION"
+    },
+    {
+      "time": "11:30",
+      "message": "INCIDENT INVOLVING CAR 11 (PER) NOTED - SAFETY CAR INFRINGEMENT"
+    },
+    {
+      "time": "11:31",
+      "message": "SAFETY CAR IN THIS LAP"
+    },
+    {
+      "time": "11:31",
+      "message": "CLEAR IN TRACK SECTOR 1"
+    },
+    {
+      "time": "11:32",
+      "message": "TRACK CLEAR"
+    },
+    {
+      "time": "11:32",
+      "message": "OVERTAKE ENABLED"
+    },
+    {
+      "time": "11:34",
+      "message": "INCIDENT INVOLVING CARS 81 (PIA) AND 12 (ANT) NOTED - SAFETY CAR INFRINGEMENT"
+    },
+    {
+      "time": "11:34",
+      "message": "FIA STEWARDS: 5 SECOND TIME PENALTY FOR CAR 11 (PER) - SAFETY CAR INFRINGEMENT"
+    },
+    {
+      "time": "11:36",
+      "message": "FIA STEWARDS: INCIDENT INVOLVING CARS 81 (PIA) AND 12 (ANT) REVIEWED NO FURTHER INVESTIGATION - SAFETY CAR INFRINGEMENT"
+    },
+    {
+      "time": "11:37",
+      "message": "CHEQUERED FLAG"
+    },
+    {
+      "time": "11:39",
+      "message": "TRACK SURFACE SLIPPERY IN TRACK SECTOR 16"
+    }
+  ]
+}

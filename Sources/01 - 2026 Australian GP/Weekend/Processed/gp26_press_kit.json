@@ -1,0 +1,9 @@
+{
+  "source_file": "gp26_press_kit.pdf",
+  "source_type": "pdf",
+  "page_count": 36,
+  "text_file": "gp26_press_kit.txt",
+  "raw_table_count": 109,
+  "raw_tables_json": "gp26_press_kit_tables.json",
+  "raw_rows_csv": "gp26_press_kit_rows.csv"
+}

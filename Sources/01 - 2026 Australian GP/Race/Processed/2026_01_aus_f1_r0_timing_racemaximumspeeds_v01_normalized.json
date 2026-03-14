@@ -1,0 +1,565 @@
+{
+  "kind": "maximum_speeds",
+  "rows": [
+    {
+      "rank": "1",
+      "measurement_point": "speed_trap",
+      "car_no": "63",
+      "driver": "G. RUSSELL",
+      "speed_kmh": "321.6"
+    },
+    {
+      "rank": "1",
+      "measurement_point": "finish_line",
+      "car_no": "5",
+      "driver": "G. BORTOLETO",
+      "speed_kmh": "323.8"
+    },
+    {
+      "rank": "1",
+      "measurement_point": "intermediate_1",
+      "car_no": "31",
+      "driver": "E. OCON",
+      "speed_kmh": "277.4"
+    },
+    {
+      "rank": "1",
+      "measurement_point": "intermediate_2",
+      "car_no": "31",
+      "driver": "E. OCON",
+      "speed_kmh": "325.8"
+    },
+    {
+      "rank": "2",
+      "measurement_point": "speed_trap",
+      "car_no": "44",
+      "driver": "L. HAMILTON",
+      "speed_kmh": "317.8"
+    },
+    {
+      "rank": "2",
+      "measurement_point": "finish_line",
+      "car_no": "87",
+      "driver": "O. BEARMAN",
+      "speed_kmh": "322.4"
+    },
+    {
+      "rank": "2",
+      "measurement_point": "intermediate_1",
+      "car_no": "16",
+      "driver": "C. LECLERC",
+      "speed_kmh": "275.9"
+    },
+    {
+      "rank": "2",
+      "measurement_point": "intermediate_2",
+      "car_no": "3",
+      "driver": "M. VERSTAPPEN",
+      "speed_kmh": "324.9"
+    },
+    {
+      "rank": "3",
+      "measurement_point": "speed_trap",
+      "car_no": "3",
+      "driver": "M. VERSTAPPEN",
+      "speed_kmh": "313.7"
+    },
+    {
+      "rank": "3",
+      "measurement_point": "finish_line",
+      "car_no": "31",
+      "driver": "E. OCON",
+      "speed_kmh": "322.3"
+    },
+    {
+      "rank": "3",
+      "measurement_point": "intermediate_1",
+      "car_no": "63",
+      "driver": "G. RUSSELL",
+      "speed_kmh": "275.7"
+    },
+    {
+      "rank": "3",
+      "measurement_point": "intermediate_2",
+      "car_no": "10",
+      "driver": "P. GASLY",
+      "speed_kmh": "324.8"
+    },
+    {
+      "rank": "4",
+      "measurement_point": "speed_trap",
+      "car_no": "5",
+      "driver": "G. BORTOLETO",
+      "speed_kmh": "306.9"
+    },
+    {
+      "rank": "4",
+      "measurement_point": "finish_line",
+      "car_no": "43",
+      "driver": "F. COLAPINTO",
+      "speed_kmh": "321.1"
+    },
+    {
+      "rank": "4",
+      "measurement_point": "intermediate_1",
+      "car_no": "44",
+      "driver": "L. HAMILTON",
+      "speed_kmh": "275.2"
+    },
+    {
+      "rank": "4",
+      "measurement_point": "intermediate_2",
+      "car_no": "55",
+      "driver": "C. SAINZ",
+      "speed_kmh": "320.0"
+    },
+    {
+      "rank": "5",
+      "measurement_point": "speed_trap",
+      "car_no": "43",
+      "driver": "F. COLAPINTO",
+      "speed_kmh": "306.9"
+    },
+    {
+      "rank": "5",
+      "measurement_point": "finish_line",
+      "car_no": "1",
+      "driver": "L. NORRIS",
+      "speed_kmh": "318.3"
+    },
+    {
+      "rank": "5",
+      "measurement_point": "intermediate_1",
+      "car_no": "87",
+      "driver": "O. BEARMAN",
+      "speed_kmh": "274.5"
+    },
+    {
+      "rank": "5",
+      "measurement_point": "intermediate_2",
+      "car_no": "23",
+      "driver": "A. ALBON",
+      "speed_kmh": "318.1"
+    },
+    {
+      "rank": "6",
+      "measurement_point": "speed_trap",
+      "car_no": "12",
+      "driver": "K. ANTONELLI",
+      "speed_kmh": "306.5"
+    },
+    {
+      "rank": "6",
+      "measurement_point": "finish_line",
+      "car_no": "55",
+      "driver": "C. SAINZ",
+      "speed_kmh": "316.7"
+    },
+    {
+      "rank": "6",
+      "measurement_point": "intermediate_1",
+      "car_no": "55",
+      "driver": "C. SAINZ",
+      "speed_kmh": "274.3"
+    },
+    {
+      "rank": "6",
+      "measurement_point": "intermediate_2",
+      "car_no": "43",
+      "driver": "F. COLAPINTO",
+      "speed_kmh": "318.0"
+    },
+    {
+      "rank": "7",
+      "measurement_point": "speed_trap",
+      "car_no": "10",
+      "driver": "P. GASLY",
+      "speed_kmh": "306.3"
+    },
+    {
+      "rank": "7",
+      "measurement_point": "finish_line",
+      "car_no": "12",
+      "driver": "K. ANTONELLI",
+      "speed_kmh": "316.2"
+    },
+    {
+      "rank": "7",
+      "measurement_point": "intermediate_1",
+      "car_no": "10",
+      "driver": "P. GASLY",
+      "speed_kmh": "274.3"
+    },
+    {
+      "rank": "7",
+      "measurement_point": "intermediate_2",
+      "car_no": "1",
+      "driver": "L. NORRIS",
+      "speed_kmh": "316.8"
+    },
+    {
+      "rank": "8",
+      "measurement_point": "speed_trap",
+      "car_no": "16",
+      "driver": "C. LECLERC",
+      "speed_kmh": "305.6"
+    },
+    {
+      "rank": "8",
+      "measurement_point": "finish_line",
+      "car_no": "63",
+      "driver": "G. RUSSELL",
+      "speed_kmh": "316.0"
+    },
+    {
+      "rank": "8",
+      "measurement_point": "intermediate_1",
+      "car_no": "43",
+      "driver": "F. COLAPINTO",
+      "speed_kmh": "273.9"
+    },
+    {
+      "rank": "8",
+      "measurement_point": "intermediate_2",
+      "car_no": "41",
+      "driver": "A. LINDBLAD",
+      "speed_kmh": "315.7"
+    },
+    {
+      "rank": "9",
+      "measurement_point": "speed_trap",
+      "car_no": "31",
+      "driver": "E. OCON",
+      "speed_kmh": "304.9"
+    },
+    {
+      "rank": "9",
+      "measurement_point": "finish_line",
+      "car_no": "3",
+      "driver": "M. VERSTAPPEN",
+      "speed_kmh": "314.8"
+    },
+    {
+      "rank": "9",
+      "measurement_point": "intermediate_1",
+      "car_no": "12",
+      "driver": "K. ANTONELLI",
+      "speed_kmh": "273.2"
+    },
+    {
+      "rank": "9",
+      "measurement_point": "intermediate_2",
+      "car_no": "12",
+      "driver": "K. ANTONELLI",
+      "speed_kmh": "315.2"
+    },
+    {
+      "rank": "10",
+      "measurement_point": "speed_trap",
+      "car_no": "55",
+      "driver": "C. SAINZ",
+      "speed_kmh": "304.3"
+    },
+    {
+      "rank": "10",
+      "measurement_point": "finish_line",
+      "car_no": "16",
+      "driver": "C. LECLERC",
+      "speed_kmh": "313.1"
+    },
+    {
+      "rank": "10",
+      "measurement_point": "intermediate_1",
+      "car_no": "3",
+      "driver": "M. VERSTAPPEN",
+      "speed_kmh": "271.0"
+    },
+    {
+      "rank": "10",
+      "measurement_point": "intermediate_2",
+      "car_no": "63",
+      "driver": "G. RUSSELL",
+      "speed_kmh": "313.2"
+    },
+    {
+      "rank": "11",
+      "measurement_point": "speed_trap",
+      "car_no": "6",
+      "driver": "I. HADJAR",
+      "speed_kmh": "302.0"
+    },
+    {
+      "rank": "11",
+      "measurement_point": "finish_line",
+      "car_no": "44",
+      "driver": "L. HAMILTON",
+      "speed_kmh": "309.8"
+    },
+    {
+      "rank": "11",
+      "measurement_point": "intermediate_1",
+      "car_no": "5",
+      "driver": "G. BORTOLETO",
+      "speed_kmh": "270.4"
+    },
+    {
+      "rank": "11",
+      "measurement_point": "intermediate_2",
+      "car_no": "87",
+      "driver": "O. BEARMAN",
+      "speed_kmh": "312.5"
+    },
+    {
+      "rank": "12",
+      "measurement_point": "speed_trap",
+      "car_no": "18",
+      "driver": "L. STROLL",
+      "speed_kmh": "302.0"
+    },
+    {
+      "rank": "12",
+      "measurement_point": "finish_line",
+      "car_no": "10",
+      "driver": "P. GASLY",
+      "speed_kmh": "308.8"
+    },
+    {
+      "rank": "12",
+      "measurement_point": "intermediate_1",
+      "car_no": "77",
+      "driver": "V. BOTTAS",
+      "speed_kmh": "270.2"
+    },
+    {
+      "rank": "12",
+      "measurement_point": "intermediate_2",
+      "car_no": "11",
+      "driver": "S. PEREZ",
+      "speed_kmh": "312.4"
+    },
+    {
+      "rank": "13",
+      "measurement_point": "speed_trap",
+      "car_no": "87",
+      "driver": "O. BEARMAN",
+      "speed_kmh": "301.7"
+    },
+    {
+      "rank": "13",
+      "measurement_point": "finish_line",
+      "car_no": "30",
+      "driver": "L. LAWSON",
+      "speed_kmh": "308.3"
+    },
+    {
+      "rank": "13",
+      "measurement_point": "intermediate_1",
+      "car_no": "1",
+      "driver": "L. NORRIS",
+      "speed_kmh": "269.0"
+    },
+    {
+      "rank": "13",
+      "measurement_point": "intermediate_2",
+      "car_no": "77",
+      "driver": "V. BOTTAS",
+      "speed_kmh": "309.8"
+    },
+    {
+      "rank": "14",
+      "measurement_point": "speed_trap",
+      "car_no": "41",
+      "driver": "A. LINDBLAD",
+      "speed_kmh": "301.5"
+    },
+    {
+      "rank": "14",
+      "measurement_point": "finish_line",
+      "car_no": "41",
+      "driver": "A. LINDBLAD",
+      "speed_kmh": "307.8"
+    },
+    {
+      "rank": "14",
+      "measurement_point": "intermediate_1",
+      "car_no": "23",
+      "driver": "A. ALBON",
+      "speed_kmh": "268.5"
+    },
+    {
+      "rank": "14",
+      "measurement_point": "intermediate_2",
+      "car_no": "30",
+      "driver": "L. LAWSON",
+      "speed_kmh": "309.4"
+    },
+    {
+      "rank": "15",
+      "measurement_point": "speed_trap",
+      "car_no": "11",
+      "driver": "S. PEREZ",
+      "speed_kmh": "298.8"
+    },
+    {
+      "rank": "15",
+      "measurement_point": "finish_line",
+      "car_no": "6",
+      "driver": "I. HADJAR",
+      "speed_kmh": "306.8"
+    },
+    {
+      "rank": "15",
+      "measurement_point": "intermediate_1",
+      "car_no": "30",
+      "driver": "L. LAWSON",
+      "speed_kmh": "264.3"
+    },
+    {
+      "rank": "15",
+      "measurement_point": "intermediate_2",
+      "car_no": "14",
+      "driver": "F. ALONSO",
+      "speed_kmh": "309.0"
+    },
+    {
+      "rank": "16",
+      "measurement_point": "speed_trap",
+      "car_no": "1",
+      "driver": "L. NORRIS",
+      "speed_kmh": "297.8"
+    },
+    {
+      "rank": "16",
+      "measurement_point": "finish_line",
+      "car_no": "11",
+      "driver": "S. PEREZ",
+      "speed_kmh": "305.6"
+    },
+    {
+      "rank": "16",
+      "measurement_point": "intermediate_1",
+      "car_no": "11",
+      "driver": "S. PEREZ",
+      "speed_kmh": "264.3"
+    },
+    {
+      "rank": "16",
+      "measurement_point": "intermediate_2",
+      "car_no": "5",
+      "driver": "G. BORTOLETO",
+      "speed_kmh": "306.5"
+    },
+    {
+      "rank": "17",
+      "measurement_point": "speed_trap",
+      "car_no": "30",
+      "driver": "L. LAWSON",
+      "speed_kmh": "297.6"
+    },
+    {
+      "rank": "17",
+      "measurement_point": "finish_line",
+      "car_no": "18",
+      "driver": "L. STROLL",
+      "speed_kmh": "304.9"
+    },
+    {
+      "rank": "17",
+      "measurement_point": "intermediate_1",
+      "car_no": "41",
+      "driver": "A. LINDBLAD",
+      "speed_kmh": "262.0"
+    },
+    {
+      "rank": "17",
+      "measurement_point": "intermediate_2",
+      "car_no": "16",
+      "driver": "C. LECLERC",
+      "speed_kmh": "306.2"
+    },
+    {
+      "rank": "18",
+      "measurement_point": "speed_trap",
+      "car_no": "77",
+      "driver": "V. BOTTAS",
+      "speed_kmh": "291.7"
+    },
+    {
+      "rank": "18",
+      "measurement_point": "finish_line",
+      "car_no": "77",
+      "driver": "V. BOTTAS",
+      "speed_kmh": "304.5"
+    },
+    {
+      "rank": "18",
+      "measurement_point": "intermediate_1",
+      "car_no": "14",
+      "driver": "F. ALONSO",
+      "speed_kmh": "259.1"
+    },
+    {
+      "rank": "18",
+      "measurement_point": "intermediate_2",
+      "car_no": "44",
+      "driver": "L. HAMILTON",
+      "speed_kmh": "306.0"
+    },
+    {
+      "rank": "19",
+      "measurement_point": "speed_trap",
+      "car_no": "23",
+      "driver": "A. ALBON",
+      "speed_kmh": "291.3"
+    },
+    {
+      "rank": "19",
+      "measurement_point": "finish_line",
+      "car_no": "23",
+      "driver": "A. ALBON",
+      "speed_kmh": "301.5"
+    },
+    {
+      "rank": "19",
+      "measurement_point": "intermediate_1",
+      "car_no": "18",
+      "driver": "L. STROLL",
+      "speed_kmh": "256.8"
+    },
+    {
+      "rank": "19",
+      "measurement_point": "intermediate_2",
+      "car_no": "18",
+      "driver": "L. STROLL",
+      "speed_kmh": "299.2"
+    },
+    {
+      "rank": "20",
+      "measurement_point": "speed_trap",
+      "car_no": "14",
+      "driver": "F. ALONSO",
+      "speed_kmh": "289.9"
+    },
+    {
+      "rank": "20",
+      "measurement_point": "finish_line",
+      "car_no": "14",
+      "driver": "F. ALONSO",
+      "speed_kmh": "297.1"
+    },
+    {
+      "rank": "20",
+      "measurement_point": "intermediate_1",
+      "car_no": "6",
+      "driver": "I. HADJAR",
+      "speed_kmh": "247.5"
+    },
+    {
+      "rank": "20",
+      "measurement_point": "intermediate_2",
+      "car_no": "6",
+      "driver": "I. HADJAR",
+      "speed_kmh": "288.0"
+    }
+  ]
+}

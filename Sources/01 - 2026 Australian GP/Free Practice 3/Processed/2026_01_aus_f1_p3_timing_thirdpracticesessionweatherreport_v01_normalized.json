@@ -1,0 +1,14 @@
+{
+  "kind": "weather_report",
+  "report_title": "Weather Report - Saturday 7 March 2026",
+  "air_pressure_max_mbar": "1014.7",
+  "air_pressure_min_mbar": "1014.2",
+  "wind_speed_max_ms": "3.7",
+  "wind_speed_min_ms": "0.3",
+  "humidity_max_pct": "66.3",
+  "humidity_min_pct": "61.9",
+  "air_temp_max_c": "21.6",
+  "air_temp_min_c": "20.6",
+  "track_temp_max_c": "39.7",
+  "track_temp_min_c": "34.7"
+}

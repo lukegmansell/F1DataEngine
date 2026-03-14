@@ -1,0 +1,147 @@
+{
+  "session": "Race",
+  "processed_files": 12,
+  "items": [
+    {
+      "source_file": "2026_01_aus_f1_r0_timing_constructorschampionship_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 1,
+      "text_file": "2026_01_aus_f1_r0_timing_constructorschampionship_v01.txt",
+      "raw_table_count": 1,
+      "raw_tables_json": "2026_01_aus_f1_r0_timing_constructorschampionship_v01_tables.json",
+      "raw_rows_csv": "2026_01_aus_f1_r0_timing_constructorschampionship_v01_rows.csv",
+      "manifest_file": "2026_01_aus_f1_r0_timing_constructorschampionship_v01.json"
+    },
+    {
+      "source_file": "2026_01_aus_f1_r0_timing_driverschampionship_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 2,
+      "text_file": "2026_01_aus_f1_r0_timing_driverschampionship_v01.txt",
+      "raw_table_count": 2,
+      "raw_tables_json": "2026_01_aus_f1_r0_timing_driverschampionship_v01_tables.json",
+      "raw_rows_csv": "2026_01_aus_f1_r0_timing_driverschampionship_v01_rows.csv",
+      "manifest_file": "2026_01_aus_f1_r0_timing_driverschampionship_v01.json"
+    },
+    {
+      "source_file": "2026_01_aus_f1_r0_timing_racebestsectortimes_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 1,
+      "text_file": "2026_01_aus_f1_r0_timing_racebestsectortimes_v01.txt",
+      "raw_table_count": 3,
+      "raw_tables_json": "2026_01_aus_f1_r0_timing_racebestsectortimes_v01_tables.json",
+      "raw_rows_csv": "2026_01_aus_f1_r0_timing_racebestsectortimes_v01_rows.csv",
+      "normalized_json": "2026_01_aus_f1_r0_timing_racebestsectortimes_v01_normalized.json",
+      "normalized_kind": "best_sector_times",
+      "normalized_csv": "2026_01_aus_f1_r0_timing_racebestsectortimes_v01_normalized.csv",
+      "manifest_file": "2026_01_aus_f1_r0_timing_racebestsectortimes_v01.json"
+    },
+    {
+      "source_file": "2026_01_aus_f1_r0_timing_racefastestlaps_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 1,
+      "text_file": "2026_01_aus_f1_r0_timing_racefastestlaps_v01.txt",
+      "raw_table_count": 1,
+      "raw_tables_json": "2026_01_aus_f1_r0_timing_racefastestlaps_v01_tables.json",
+      "raw_rows_csv": "2026_01_aus_f1_r0_timing_racefastestlaps_v01_rows.csv",
+      "normalized_json": "2026_01_aus_f1_r0_timing_racefastestlaps_v01_normalized.json",
+      "normalized_kind": "fastest_laps",
+      "normalized_csv": "2026_01_aus_f1_r0_timing_racefastestlaps_v01_normalized.csv",
+      "manifest_file": "2026_01_aus_f1_r0_timing_racefastestlaps_v01.json"
+    },
+    {
+      "source_file": "2026_01_aus_f1_r0_timing_racehistorychart_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 12,
+      "text_file": "2026_01_aus_f1_r0_timing_racehistorychart_v01.txt",
+      "raw_table_count": 58,
+      "raw_tables_json": "2026_01_aus_f1_r0_timing_racehistorychart_v01_tables.json",
+      "raw_rows_csv": "2026_01_aus_f1_r0_timing_racehistorychart_v01_rows.csv",
+      "manifest_file": "2026_01_aus_f1_r0_timing_racehistorychart_v01.json"
+    },
+    {
+      "source_file": "2026_01_aus_f1_r0_timing_racemaximumspeeds_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 1,
+      "text_file": "2026_01_aus_f1_r0_timing_racemaximumspeeds_v01.txt",
+      "raw_table_count": 4,
+      "raw_tables_json": "2026_01_aus_f1_r0_timing_racemaximumspeeds_v01_tables.json",
+      "raw_rows_csv": "2026_01_aus_f1_r0_timing_racemaximumspeeds_v01_rows.csv",
+      "normalized_json": "2026_01_aus_f1_r0_timing_racemaximumspeeds_v01_normalized.json",
+      "normalized_kind": "maximum_speeds",
+      "normalized_csv": "2026_01_aus_f1_r0_timing_racemaximumspeeds_v01_normalized.csv",
+      "manifest_file": "2026_01_aus_f1_r0_timing_racemaximumspeeds_v01.json"
+    },
+    {
+      "source_file": "2026_01_aus_f1_r0_timing_raceontrackanalysis_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 2,
+      "text_file": "2026_01_aus_f1_r0_timing_raceontrackanalysis_v01.txt",
+      "raw_table_count": 20,
+      "raw_tables_json": "2026_01_aus_f1_r0_timing_raceontrackanalysis_v01_tables.json",
+      "raw_rows_csv": "2026_01_aus_f1_r0_timing_raceontrackanalysis_v01_rows.csv",
+      "normalized_json": "2026_01_aus_f1_r0_timing_raceontrackanalysis_v01_normalized.json",
+      "normalized_kind": "on_track_analysis",
+      "normalized_csv": "2026_01_aus_f1_r0_timing_raceontrackanalysis_v01_normalized.csv",
+      "manifest_file": "2026_01_aus_f1_r0_timing_raceontrackanalysis_v01.json"
+    },
+    {
+      "source_file": "2026_01_aus_f1_r0_timing_racepitstopsummary_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 1,
+      "text_file": "2026_01_aus_f1_r0_timing_racepitstopsummary_v01.txt",
+      "raw_table_count": 1,
+      "raw_tables_json": "2026_01_aus_f1_r0_timing_racepitstopsummary_v01_tables.json",
+      "raw_rows_csv": "2026_01_aus_f1_r0_timing_racepitstopsummary_v01_rows.csv",
+      "normalized_json": "2026_01_aus_f1_r0_timing_racepitstopsummary_v01_normalized.json",
+      "normalized_kind": "pit_stop_summary",
+      "normalized_csv": "2026_01_aus_f1_r0_timing_racepitstopsummary_v01_normalized.csv",
+      "manifest_file": "2026_01_aus_f1_r0_timing_racepitstopsummary_v01.json"
+    },
+    {
+      "source_file": "2026_01_aus_f1_r0_timing_raceprovisionalclassification_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 1,
+      "text_file": "2026_01_aus_f1_r0_timing_raceprovisionalclassification_v01.txt",
+      "raw_table_count": 3,
+      "raw_tables_json": "2026_01_aus_f1_r0_timing_raceprovisionalclassification_v01_tables.json",
+      "raw_rows_csv": "2026_01_aus_f1_r0_timing_raceprovisionalclassification_v01_rows.csv",
+      "normalized_json": "2026_01_aus_f1_r0_timing_raceprovisionalclassification_v01_normalized.json",
+      "normalized_kind": "race_classification",
+      "normalized_csv": "2026_01_aus_f1_r0_timing_raceprovisionalclassification_v01_normalized.csv",
+      "manifest_file": "2026_01_aus_f1_r0_timing_raceprovisionalclassification_v01.json"
+    },
+    {
+      "source_file": "2026_01_aus_f1_r0_timing_raceracecontrolmessages_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 4,
+      "text_file": "2026_01_aus_f1_r0_timing_raceracecontrolmessages_v01.txt",
+      "raw_table_count": 4,
+      "raw_tables_json": "2026_01_aus_f1_r0_timing_raceracecontrolmessages_v01_tables.json",
+      "raw_rows_csv": "2026_01_aus_f1_r0_timing_raceracecontrolmessages_v01_rows.csv",
+      "normalized_json": "2026_01_aus_f1_r0_timing_raceracecontrolmessages_v01_normalized.json",
+      "normalized_kind": "race_control_messages",
+      "normalized_csv": "2026_01_aus_f1_r0_timing_raceracecontrolmessages_v01_normalized.csv",
+      "manifest_file": "2026_01_aus_f1_r0_timing_raceracecontrolmessages_v01.json"
+    },
+    {
+      "source_file": "2026_01_aus_f1_r0_timing_racesectoranalysis_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 19,
+      "text_file": "2026_01_aus_f1_r0_timing_racesectoranalysis_v01.txt",
+      "raw_table_count": 40,
+      "raw_tables_json": "2026_01_aus_f1_r0_timing_racesectoranalysis_v01_tables.json",
+      "raw_rows_csv": "2026_01_aus_f1_r0_timing_racesectoranalysis_v01_rows.csv",
+      "manifest_file": "2026_01_aus_f1_r0_timing_racesectoranalysis_v01.json"
+    },
+    {
+      "source_file": "2026_01_aus_f1_r0_timing_raceweatherreport_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 1,
+      "text_file": "2026_01_aus_f1_r0_timing_raceweatherreport_v01.txt",
+      "raw_table_count": 0,
+      "normalized_json": "2026_01_aus_f1_r0_timing_raceweatherreport_v01_normalized.json",
+      "normalized_kind": "weather_report",
+      "manifest_file": "2026_01_aus_f1_r0_timing_raceweatherreport_v01.json"
+    }
+  ]
+}

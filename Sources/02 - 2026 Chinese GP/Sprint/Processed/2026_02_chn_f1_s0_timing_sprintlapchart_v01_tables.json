@@ -1,0 +1,62 @@
+{
+  "tables": [
+    {
+      "page": 1,
+      "table_index": 1,
+      "row_count": 1,
+      "column_count": 6,
+      "rows": [
+        [
+          "63",
+          "12",
+          "16",
+          "44",
+          "1",
+          "81"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "table_index": 2,
+      "row_count": 1,
+      "column_count": 4,
+      "rows": [
+        [
+          "3",
+          "6",
+          "43",
+          "23"
+        ]
+      ]
+    },
+    {
+      "page": 1,
+      "table_index": 3,
+      "row_count": 1,
+      "column_count": 2,
+      "rows": [
+        [
+          "18",
+          "11"
+        ]
+      ]
+    },
+    {
+      "page": 2,
+      "table_index": 1,
+      "row_count": 2,
+      "column_count": 2,
+      "rows": [
+        [
+          "",
+          "41"
+        ],
+        [
+          "77",
+          ""
+        ]
+      ]
+    }
+  ]
+}

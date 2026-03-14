@@ -1,0 +1,30 @@
+{
+  "season": 2026,
+  "total_rounds": 24,
+  "races": [
+    {"round": 1, "gp": "Australian Grand Prix", "date": "2026-03-08", "venue": "Melbourne", "sprint": false},
+    {"round": 2, "gp": "Chinese Grand Prix", "date": "2026-03-15", "venue": "Shanghai", "sprint": true},
+    {"round": 3, "gp": "Japanese Grand Prix", "date": "2026-03-29", "venue": "Suzuka", "sprint": false},
+    {"round": 4, "gp": "Bahrain Grand Prix", "date": "2026-04-12", "venue": "Sakhir", "sprint": false},
+    {"round": 5, "gp": "Saudi Arabian Grand Prix", "date": "2026-04-19", "venue": "Jeddah", "sprint": false},
+    {"round": 6, "gp": "Miami Grand Prix", "date": "2026-05-03", "venue": "Miami", "sprint": true},
+    {"round": 7, "gp": "Canadian Grand Prix", "date": "2026-05-24", "venue": "Montreal", "sprint": true},
+    {"round": 8, "gp": "Monaco Grand Prix", "date": "2026-06-07", "venue": "Monte-Carlo", "sprint": false},
+    {"round": 9, "gp": "Barcelona Grand Prix", "date": "2026-06-14", "venue": "Barcelona", "sprint": false},
+    {"round": 10, "gp": "Austrian Grand Prix", "date": "2026-06-28", "venue": "Spielberg", "sprint": false},
+    {"round": 11, "gp": "British Grand Prix", "date": "2026-07-05", "venue": "Silverstone", "sprint": true},
+    {"round": 12, "gp": "Belgian Grand Prix", "date": "2026-07-19", "venue": "Spa-Francorchamps", "sprint": false},
+    {"round": 13, "gp": "Hungarian Grand Prix", "date": "2026-07-26", "venue": "Budapest", "sprint": false},
+    {"round": 14, "gp": "Dutch Grand Prix", "date": "2026-08-23", "venue": "Zandvoort", "sprint": true},
+    {"round": 15, "gp": "Italian Grand Prix", "date": "2026-09-06", "venue": "Monza", "sprint": false},
+    {"round": 16, "gp": "Spanish Grand Prix", "date": "2026-09-13", "venue": "Madrid", "sprint": false},
+    {"round": 17, "gp": "Azerbaijan Grand Prix", "date": "2026-09-26", "venue": "Baku", "sprint": false},
+    {"round": 18, "gp": "Singapore Grand Prix", "date": "2026-10-11", "venue": "Singapore", "sprint": true},
+    {"round": 19, "gp": "United States Grand Prix", "date": "2026-10-25", "venue": "Austin", "sprint": false},
+    {"round": 20, "gp": "Mexico City Grand Prix", "date": "2026-11-01", "venue": "Mexico City", "sprint": false},
+    {"round": 21, "gp": "São Paulo Grand Prix", "date": "2026-11-08", "venue": "São Paulo", "sprint": false},
+    {"round": 22, "gp": "Las Vegas Grand Prix", "date": "2026-11-21", "venue": "Las Vegas", "sprint": false},
+    {"round": 23, "gp": "Qatar Grand Prix", "date": "2026-11-29", "venue": "Lusail", "sprint": false},
+    {"round": 24, "gp": "Abu Dhabi Grand Prix", "date": "2026-12-06", "venue": "Yas Marina", "sprint": false}
+  ]
+}

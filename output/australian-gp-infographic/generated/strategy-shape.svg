@@ -1,0 +1,93 @@
+
+    <svg xmlns="http://www.w3.org/2000/svg" width="680" height="260" viewBox="0 0 680 260">
+      <rect width="680" height="260" rx="26" fill="#102233"/>
+      <text x="24" y="24" font-size="18" font-weight="700" fill="#F5F7FA">Strategy shape</text>
+      
+        <line x1="150" y1="34" x2="150" y2="240" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+        <text x="150" y="24" text-anchor="middle" font-size="10" fill="#9EB8CB">0</text>
+      
+        <line x1="231.0344827586207" y1="34" x2="231.0344827586207" y2="240" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+        <text x="231.0344827586207" y="24" text-anchor="middle" font-size="10" fill="#9EB8CB">10</text>
+      
+        <line x1="312.0689655172414" y1="34" x2="312.0689655172414" y2="240" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+        <text x="312.0689655172414" y="24" text-anchor="middle" font-size="10" fill="#9EB8CB">20</text>
+      
+        <line x1="393.1034482758621" y1="34" x2="393.1034482758621" y2="240" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+        <text x="393.1034482758621" y="24" text-anchor="middle" font-size="10" fill="#9EB8CB">30</text>
+      
+        <line x1="474.1379310344828" y1="34" x2="474.1379310344828" y2="240" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+        <text x="474.1379310344828" y="24" text-anchor="middle" font-size="10" fill="#9EB8CB">40</text>
+      
+        <line x1="555.1724137931035" y1="34" x2="555.1724137931035" y2="240" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+        <text x="555.1724137931035" y="24" text-anchor="middle" font-size="10" fill="#9EB8CB">50</text>
+      
+        <line x1="620" y1="34" x2="620" y2="240" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1"/>
+        <text x="620" y="24" text-anchor="middle" font-size="10" fill="#9EB8CB">58</text>
+      
+      
+        <g>
+          <text x="24" y="59" font-size="13" font-weight="700" fill="#F5F7FA">George Russell</text>
+          <text x="24" y="74" font-size="10.5" fill="#9EB8CB">One-stop</text>
+          
+            <rect x="150" y="46" width="97.24137931034483" height="16" rx="8" fill="#00D2BE" fill-opacity="0.68"/>
+          
+            <rect x="251.24137931034483" y="46" width="380.86206896551727" height="16" rx="8" fill="#00D2BE"/>
+          
+        </g>
+      
+        <g>
+          <text x="24" y="95" font-size="13" font-weight="700" fill="#F5F7FA">Kimi Antonelli</text>
+          <text x="24" y="110" font-size="10.5" fill="#9EB8CB">One-stop</text>
+          
+            <rect x="150" y="82" width="97.24137931034483" height="16" rx="8" fill="#00D2BE" fill-opacity="0.68"/>
+          
+            <rect x="251.24137931034483" y="82" width="380.86206896551727" height="16" rx="8" fill="#00D2BE"/>
+          
+        </g>
+      
+        <g>
+          <text x="24" y="131" font-size="13" font-weight="700" fill="#F5F7FA">Charles Leclerc</text>
+          <text x="24" y="146" font-size="10.5" fill="#9EB8CB">One-stop</text>
+          
+            <rect x="150" y="118" width="202.58620689655174" height="16" rx="8" fill="#DC0000" fill-opacity="0.68"/>
+          
+            <rect x="356.58620689655174" y="118" width="275.51724137931035" height="16" rx="8" fill="#DC0000"/>
+          
+        </g>
+      
+        <g>
+          <text x="24" y="167" font-size="13" font-weight="700" fill="#F5F7FA">Lewis Hamilton</text>
+          <text x="24" y="182" font-size="10.5" fill="#9EB8CB">One-stop</text>
+          
+            <rect x="150" y="154" width="226.89655172413794" height="16" rx="8" fill="#DC0000" fill-opacity="0.68"/>
+          
+            <rect x="380.8965517241379" y="154" width="251.20689655172416" height="16" rx="8" fill="#DC0000"/>
+          
+        </g>
+      
+        <g>
+          <text x="24" y="203" font-size="13" font-weight="700" fill="#F5F7FA">Lando Norris</text>
+          <text x="24" y="218" font-size="10.5" fill="#9EB8CB">Two-stop</text>
+          
+            <rect x="150" y="190" width="89.13793103448276" height="16" rx="8" fill="#FF8700" fill-opacity="0.68"/>
+          
+            <rect x="243.13793103448276" y="190" width="186.3793103448276" height="16" rx="8" fill="#FF8700"/>
+          
+            <rect x="433.51724137931035" y="190" width="202.58620689655174" height="16" rx="8" fill="#FF8700"/>
+          
+        </g>
+      
+        <g>
+          <text x="24" y="239" font-size="13" font-weight="700" fill="#F5F7FA">Max Verstappen</text>
+          <text x="24" y="254" font-size="10.5" fill="#9EB8CB">Two-stop</text>
+          
+            <rect x="150" y="226" width="145.86206896551724" height="16" rx="8" fill="#1E5BC6" fill-opacity="0.68"/>
+          
+            <rect x="299.8620689655172" y="226" width="186.3793103448276" height="16" rx="8" fill="#1E5BC6"/>
+          
+            <rect x="490.24137931034477" y="226" width="145.86206896551724" height="16" rx="8" fill="#1E5BC6"/>
+          
+        </g>
+      
+    </svg>
+  

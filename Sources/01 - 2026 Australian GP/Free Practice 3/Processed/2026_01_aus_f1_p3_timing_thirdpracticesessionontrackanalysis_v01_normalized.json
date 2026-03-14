@@ -1,0 +1,707 @@
+{
+  "kind": "on_track_analysis",
+  "rows": [
+    {
+      "car_no": "1",
+      "driver": "Lando NORRIS",
+      "stint_number": 1,
+      "pit_exit": "12:54:49",
+      "laps": "5",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "3",
+      "driver": "Max VERSTAPPEN",
+      "stint_number": 1,
+      "pit_exit": "13:11:20",
+      "laps": "3",
+      "pit_entry": "13:16:18",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "1",
+      "driver": "Lando NORRIS",
+      "stint_number": 2,
+      "pit_exit": "13:11:02",
+      "laps": "12",
+      "pit_entry": "13:30:36",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "3",
+      "driver": "Max VERSTAPPEN",
+      "stint_number": 2,
+      "pit_exit": "13:16:41",
+      "laps": "8",
+      "pit_entry": "13:28:20",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "1",
+      "driver": "Lando NORRIS",
+      "stint_number": 3,
+      "pit_exit": "13:46:02",
+      "laps": "5",
+      "pit_entry": "13:54:50",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "3",
+      "driver": "Max VERSTAPPEN",
+      "stint_number": 3,
+      "pit_exit": "13:47:36",
+      "laps": "4",
+      "pit_entry": "13:55:04",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "5",
+      "driver": "Gabriel BORTOLETO",
+      "stint_number": 1,
+      "pit_exit": "12:52:39",
+      "laps": "6",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "6",
+      "driver": "Isack HADJAR",
+      "stint_number": 1,
+      "pit_exit": "13:11:31",
+      "laps": "11",
+      "pit_entry": "13:28:43",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "5",
+      "driver": "Gabriel BORTOLETO",
+      "stint_number": 2,
+      "pit_exit": "13:12:31",
+      "laps": "6",
+      "pit_entry": "13:22:24",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "6",
+      "driver": "Isack HADJAR",
+      "stint_number": 2,
+      "pit_exit": "13:47:33",
+      "laps": "4",
+      "pit_entry": "13:54:53",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "5",
+      "driver": "Gabriel BORTOLETO",
+      "stint_number": 3,
+      "pit_exit": "13:35:27",
+      "laps": "2",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "5",
+      "driver": "Gabriel BORTOLETO",
+      "stint_number": 4,
+      "pit_exit": "13:46:36",
+      "laps": "5",
+      "pit_entry": "13:56:00",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "10",
+      "driver": "Pierre GASLY",
+      "stint_number": 1,
+      "pit_exit": "12:50:59",
+      "laps": "8",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "11",
+      "driver": "Sergio PEREZ",
+      "stint_number": 1,
+      "pit_exit": "12:50:23",
+      "laps": "5",
+      "pit_entry": "12:59:08",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "10",
+      "driver": "Pierre GASLY",
+      "stint_number": 2,
+      "pit_exit": "13:13:11",
+      "laps": "11",
+      "pit_entry": "13:29:47",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "11",
+      "driver": "Sergio PEREZ",
+      "stint_number": 2,
+      "pit_exit": "13:12:23",
+      "laps": "12",
+      "pit_entry": "13:30:59",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "10",
+      "driver": "Pierre GASLY",
+      "stint_number": 3,
+      "pit_exit": "13:30:08",
+      "laps": "1",
+      "pit_entry": "13:31:40",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "11",
+      "driver": "Sergio PEREZ",
+      "stint_number": 3,
+      "pit_exit": "13:47:50",
+      "laps": "4",
+      "pit_entry": "13:55:49",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "10",
+      "driver": "Pierre GASLY",
+      "stint_number": 4,
+      "pit_exit": "13:36:46",
+      "laps": "1",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "10",
+      "driver": "Pierre GASLY",
+      "stint_number": 5,
+      "pit_exit": "13:46:26",
+      "laps": "5",
+      "pit_entry": "13:55:36",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "12",
+      "driver": "Kimi ANTONELLI",
+      "stint_number": 1,
+      "pit_exit": "12:57:30",
+      "laps": "4",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "14",
+      "driver": "Fernando ALONSO",
+      "stint_number": 1,
+      "pit_exit": "12:51:11",
+      "laps": "5",
+      "pit_entry": "12:59:05",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "12",
+      "driver": "Kimi ANTONELLI",
+      "stint_number": 2,
+      "pit_exit": "13:11:38",
+      "laps": "3",
+      "pit_entry": "13:16:37",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "14",
+      "driver": "Fernando ALONSO",
+      "stint_number": 2,
+      "pit_exit": "13:03:05",
+      "laps": "1",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "12",
+      "driver": "Kimi ANTONELLI",
+      "stint_number": 3,
+      "pit_exit": "13:17:02",
+      "laps": "9",
+      "pit_entry": "13:29:52",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "14",
+      "driver": "Fernando ALONSO",
+      "stint_number": 3,
+      "pit_exit": "13:12:45",
+      "laps": "5",
+      "pit_entry": "13:20:51",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "12",
+      "driver": "Kimi ANTONELLI",
+      "stint_number": 4,
+      "pit_exit": "13:35:04",
+      "laps": "2",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "14",
+      "driver": "Fernando ALONSO",
+      "stint_number": 4,
+      "pit_exit": "13:24:45",
+      "laps": "5",
+      "pit_entry": "13:32:31",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "14",
+      "driver": "Fernando ALONSO",
+      "stint_number": 5,
+      "pit_exit": "13:47:42",
+      "laps": "4",
+      "pit_entry": "13:55:26",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "16",
+      "driver": "Charles LECLERC",
+      "stint_number": 1,
+      "pit_exit": "12:57:32",
+      "laps": "4",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "16",
+      "driver": "Charles LECLERC",
+      "stint_number": 2,
+      "pit_exit": "13:11:28",
+      "laps": "5",
+      "pit_entry": "13:19:48",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "16",
+      "driver": "Charles LECLERC",
+      "stint_number": 3,
+      "pit_exit": "13:20:17",
+      "laps": "6",
+      "pit_entry": "13:30:04",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "16",
+      "driver": "Charles LECLERC",
+      "stint_number": 4,
+      "pit_exit": "13:46:10",
+      "laps": "5",
+      "pit_entry": "13:55:29",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "23",
+      "driver": "Alexander ALBON",
+      "stint_number": 1,
+      "pit_exit": "13:12:20",
+      "laps": "12",
+      "pit_entry": "13:32:20",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "27",
+      "driver": "Nico HULKENBERG",
+      "stint_number": 1,
+      "pit_exit": "12:52:37",
+      "laps": "7",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "23",
+      "driver": "Alexander ALBON",
+      "stint_number": 2,
+      "pit_exit": "13:46:12",
+      "laps": "5",
+      "pit_entry": "13:55:32",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "27",
+      "driver": "Nico HULKENBERG",
+      "stint_number": 2,
+      "pit_exit": "13:13:48",
+      "laps": "4",
+      "pit_entry": "13:20:04",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "27",
+      "driver": "Nico HULKENBERG",
+      "stint_number": 3,
+      "pit_exit": "13:20:28",
+      "laps": "3",
+      "pit_entry": "13:25:23",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "27",
+      "driver": "Nico HULKENBERG",
+      "stint_number": 4,
+      "pit_exit": "13:31:18",
+      "laps": "4",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "27",
+      "driver": "Nico HULKENBERG",
+      "stint_number": 5,
+      "pit_exit": "13:46:58",
+      "laps": "4",
+      "pit_entry": "13:54:21",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "30",
+      "driver": "Liam LAWSON",
+      "stint_number": 1,
+      "pit_exit": "13:12:08",
+      "laps": "9",
+      "pit_entry": "13:26:56",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "31",
+      "driver": "Esteban OCON",
+      "stint_number": 1,
+      "pit_exit": "12:55:11",
+      "laps": "5",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "30",
+      "driver": "Liam LAWSON",
+      "stint_number": 2,
+      "pit_exit": "13:27:13",
+      "laps": "1",
+      "pit_entry": "13:29:22",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "31",
+      "driver": "Esteban OCON",
+      "stint_number": 2,
+      "pit_exit": "13:12:33",
+      "laps": "7",
+      "pit_entry": "13:23:57",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "30",
+      "driver": "Liam LAWSON",
+      "stint_number": 3,
+      "pit_exit": "13:35:49",
+      "laps": "1",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "31",
+      "driver": "Esteban OCON",
+      "stint_number": 3,
+      "pit_exit": "13:35:20",
+      "laps": "2",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "30",
+      "driver": "Liam LAWSON",
+      "stint_number": 4,
+      "pit_exit": "13:47:55",
+      "laps": "2",
+      "pit_entry": "13:51:31",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "31",
+      "driver": "Esteban OCON",
+      "stint_number": 4,
+      "pit_exit": "13:46:17",
+      "laps": "5",
+      "pit_entry": "13:56:06",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "41",
+      "driver": "Arvid LINDBLAD",
+      "stint_number": 1,
+      "pit_exit": "13:11:55",
+      "laps": "8",
+      "pit_entry": "13:24:56",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "43",
+      "driver": "Franco COLAPINTO",
+      "stint_number": 1,
+      "pit_exit": "12:50:04",
+      "laps": "8",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "41",
+      "driver": "Arvid LINDBLAD",
+      "stint_number": 2,
+      "pit_exit": "13:25:11",
+      "laps": "1",
+      "pit_entry": "13:27:10",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "43",
+      "driver": "Franco COLAPINTO",
+      "stint_number": 2,
+      "pit_exit": "13:12:27",
+      "laps": "2",
+      "pit_entry": "13:15:40",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "41",
+      "driver": "Arvid LINDBLAD",
+      "stint_number": 3,
+      "pit_exit": "13:35:12",
+      "laps": "2",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "43",
+      "driver": "Franco COLAPINTO",
+      "stint_number": 3,
+      "pit_exit": "13:16:22",
+      "laps": "7",
+      "pit_entry": "13:28:15",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "41",
+      "driver": "Arvid LINDBLAD",
+      "stint_number": 4,
+      "pit_exit": "13:47:06",
+      "laps": "4",
+      "pit_entry": "13:54:20",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "43",
+      "driver": "Franco COLAPINTO",
+      "stint_number": 4,
+      "pit_exit": "13:35:41",
+      "laps": "1",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "43",
+      "driver": "Franco COLAPINTO",
+      "stint_number": 5,
+      "pit_exit": "13:47:28",
+      "laps": "4",
+      "pit_entry": "13:54:55",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "44",
+      "driver": "Lewis HAMILTON",
+      "stint_number": 1,
+      "pit_exit": "12:50:29",
+      "laps": "8",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "55",
+      "driver": "Carlos SAINZ",
+      "stint_number": 1,
+      "pit_exit": "12:56:31",
+      "laps": "1",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "44",
+      "driver": "Lewis HAMILTON",
+      "stint_number": 2,
+      "pit_exit": "13:12:51",
+      "laps": "10",
+      "pit_entry": "13:29:49",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "44",
+      "driver": "Lewis HAMILTON",
+      "stint_number": 3,
+      "pit_exit": "13:47:01",
+      "laps": "4",
+      "pit_entry": "13:54:28",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "63",
+      "driver": "George RUSSELL",
+      "stint_number": 1,
+      "pit_exit": "12:58:15",
+      "laps": "3",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "77",
+      "driver": "Valtteri BOTTAS",
+      "stint_number": 1,
+      "pit_exit": "13:12:00",
+      "laps": "5",
+      "pit_entry": "13:20:27",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "63",
+      "driver": "George RUSSELL",
+      "stint_number": 2,
+      "pit_exit": "13:11:11",
+      "laps": "4",
+      "pit_entry": "13:17:35",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "77",
+      "driver": "Valtteri BOTTAS",
+      "stint_number": 2,
+      "pit_exit": "13:20:52",
+      "laps": "3",
+      "pit_entry": "13:26:00",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "63",
+      "driver": "George RUSSELL",
+      "stint_number": 3,
+      "pit_exit": "13:17:57",
+      "laps": "9",
+      "pit_entry": "13:30:47",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "77",
+      "driver": "Valtteri BOTTAS",
+      "stint_number": 3,
+      "pit_exit": "13:47:13",
+      "laps": "4",
+      "pit_entry": "13:54:48",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "63",
+      "driver": "George RUSSELL",
+      "stint_number": 4,
+      "pit_exit": "13:34:51",
+      "laps": "2",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "63",
+      "driver": "George RUSSELL",
+      "stint_number": 5,
+      "pit_exit": "13:46:07",
+      "laps": "5",
+      "pit_entry": "13:55:13",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "81",
+      "driver": "Oscar PIASTRI",
+      "stint_number": 1,
+      "pit_exit": "13:11:06",
+      "laps": "12",
+      "pit_entry": "13:30:09",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "87",
+      "driver": "Oliver BEARMAN",
+      "stint_number": 1,
+      "pit_exit": "12:55:17",
+      "laps": "3",
+      "pit_entry": "13:00:15",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "81",
+      "driver": "Oscar PIASTRI",
+      "stint_number": 2,
+      "pit_exit": "13:30:26",
+      "laps": "1",
+      "pit_entry": "13:32:18",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "87",
+      "driver": "Oliver BEARMAN",
+      "stint_number": 2,
+      "pit_exit": "13:12:35",
+      "laps": "7",
+      "pit_entry": "13:25:10",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "81",
+      "driver": "Oscar PIASTRI",
+      "stint_number": 3,
+      "pit_exit": "13:46:32",
+      "laps": "4",
+      "pit_entry": "13:54:07",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "87",
+      "driver": "Oliver BEARMAN",
+      "stint_number": 3,
+      "pit_exit": "13:25:41",
+      "laps": "2",
+      "pit_entry": "13:29:29",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "87",
+      "driver": "Oliver BEARMAN",
+      "stint_number": 4,
+      "pit_exit": "13:29:44",
+      "laps": "1",
+      "pit_entry": "13:31:33",
+      "stint_complete": "true"
+    },
+    {
+      "car_no": "87",
+      "driver": "Oliver BEARMAN",
+      "stint_number": 5,
+      "pit_exit": "13:35:56",
+      "laps": "1",
+      "pit_entry": "INCOMPLETE",
+      "stint_complete": "false"
+    },
+    {
+      "car_no": "87",
+      "driver": "Oliver BEARMAN",
+      "stint_number": 6,
+      "pit_exit": "13:47:48",
+      "laps": "4",
+      "pit_entry": "13:55:33",
+      "stint_complete": "true"
+    }
+  ]
+}

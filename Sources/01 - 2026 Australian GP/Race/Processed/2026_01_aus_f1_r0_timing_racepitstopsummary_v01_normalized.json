@@ -1,0 +1,325 @@
+{
+  "kind": "pit_stop_summary",
+  "rows": [
+    {
+      "car_no": "43",
+      "driver": "Franco COLAPINTO",
+      "team": "BWT Alpine F1 Team",
+      "lap": "9",
+      "time_of_day": "15:16:40",
+      "stop_number": "1",
+      "stop_duration": "27.733",
+      "total_pit_time": "27.733"
+    },
+    {
+      "car_no": "1",
+      "driver": "Lando NORRIS",
+      "team": "McLaren Mastercard F1 Team",
+      "lap": "11",
+      "time_of_day": "15:19:21",
+      "stop_number": "1",
+      "stop_duration": "18.266",
+      "total_pit_time": "18.266"
+    },
+    {
+      "car_no": "31",
+      "driver": "Esteban OCON",
+      "team": "TGR Haas F1 Team",
+      "lap": "11",
+      "time_of_day": "15:19:26",
+      "stop_number": "1",
+      "stop_duration": "18.570",
+      "total_pit_time": "18.570"
+    },
+    {
+      "car_no": "10",
+      "driver": "Pierre GASLY",
+      "team": "BWT Alpine F1 Team",
+      "lap": "11",
+      "time_of_day": "15:19:27",
+      "stop_number": "1",
+      "stop_duration": "18.672",
+      "total_pit_time": "18.672"
+    },
+    {
+      "car_no": "55",
+      "driver": "Carlos SAINZ",
+      "team": "Atlassian Williams F1 Team",
+      "lap": "11",
+      "time_of_day": "15:19:35",
+      "stop_number": "1",
+      "stop_duration": "19.859",
+      "total_pit_time": "19.859"
+    },
+    {
+      "car_no": "30",
+      "driver": "Liam LAWSON",
+      "team": "Visa Cash App Racing Bulls F1 Team",
+      "lap": "11",
+      "time_of_day": "15:19:42",
+      "stop_number": "1",
+      "stop_duration": "19.112",
+      "total_pit_time": "19.112"
+    },
+    {
+      "car_no": "14",
+      "driver": "Fernando ALONSO",
+      "team": "Aston Martin Aramco F1 Team",
+      "lap": "11",
+      "time_of_day": "15:19:50",
+      "stop_number": "1",
+      "stop_duration": "25.895",
+      "total_pit_time": "25.895"
+    },
+    {
+      "car_no": "18",
+      "driver": "Lance STROLL",
+      "team": "Aston Martin Aramco F1 Team",
+      "lap": "11",
+      "time_of_day": "15:20:00",
+      "stop_number": "1",
+      "stop_duration": "36.686",
+      "total_pit_time": "36.686"
+    },
+    {
+      "car_no": "63",
+      "driver": "George RUSSELL",
+      "team": "Mercedes-AMG PETRONAS F1 Team",
+      "lap": "12",
+      "time_of_day": "15:20:57",
+      "stop_number": "1",
+      "stop_duration": "17.794",
+      "total_pit_time": "17.794"
+    },
+    {
+      "car_no": "12",
+      "driver": "Kimi ANTONELLI",
+      "team": "Mercedes-AMG PETRONAS F1 Team",
+      "lap": "12",
+      "time_of_day": "15:20:59",
+      "stop_number": "1",
+      "stop_duration": "20.985",
+      "total_pit_time": "20.985"
+    },
+    {
+      "car_no": "23",
+      "driver": "Alexander ALBON",
+      "team": "Atlassian Williams F1 Team",
+      "lap": "12",
+      "time_of_day": "15:21:28",
+      "stop_number": "1",
+      "stop_duration": "18.118",
+      "total_pit_time": "18.118"
+    },
+    {
+      "car_no": "77",
+      "driver": "Valtteri BOTTAS",
+      "team": "Cadillac Formula 1 Team",
+      "lap": "12",
+      "time_of_day": "15:22:42",
+      "stop_number": "1",
+      "stop_duration": "30.387",
+      "total_pit_time": "30.387"
+    },
+    {
+      "car_no": "14",
+      "driver": "Fernando ALONSO",
+      "team": "Aston Martin Aramco F1 Team",
+      "lap": "13",
+      "time_of_day": "15:23:55",
+      "stop_number": "2",
+      "stop_duration": "16:12.356",
+      "total_pit_time": "16:38.251"
+    },
+    {
+      "car_no": "41",
+      "driver": "Arvid LINDBLAD",
+      "team": "Visa Cash App Racing Bulls F1 Team",
+      "lap": "18",
+      "time_of_day": "15:30:28",
+      "stop_number": "1",
+      "stop_duration": "18.506",
+      "total_pit_time": "18.506"
+    },
+    {
+      "car_no": "3",
+      "driver": "Max VERSTAPPEN",
+      "team": "Oracle Red Bull Racing",
+      "lap": "18",
+      "time_of_day": "15:30:29",
+      "stop_number": "1",
+      "stop_duration": "19.070",
+      "total_pit_time": "19.070"
+    },
+    {
+      "car_no": "87",
+      "driver": "Oliver BEARMAN",
+      "team": "TGR Haas F1 Team",
+      "lap": "18",
+      "time_of_day": "15:30:30",
+      "stop_number": "1",
+      "stop_duration": "18.774",
+      "total_pit_time": "18.774"
+    },
+    {
+      "car_no": "5",
+      "driver": "Gabriel BORTOLETO",
+      "team": "Audi Revolut F1 Team",
+      "lap": "18",
+      "time_of_day": "15:30:35",
+      "stop_number": "1",
+      "stop_duration": "18.916",
+      "total_pit_time": "18.916"
+    },
+    {
+      "car_no": "11",
+      "driver": "Sergio PEREZ",
+      "team": "Cadillac Formula 1 Team",
+      "lap": "18",
+      "time_of_day": "15:31:24",
+      "stop_number": "1",
+      "stop_duration": "21.371",
+      "total_pit_time": "21.371"
+    },
+    {
+      "car_no": "16",
+      "driver": "Charles LECLERC",
+      "team": "Scuderia Ferrari HP",
+      "lap": "25",
+      "time_of_day": "15:40:29",
+      "stop_number": "1",
+      "stop_duration": "17.664",
+      "total_pit_time": "17.664"
+    },
+    {
+      "car_no": "18",
+      "driver": "Lance STROLL",
+      "team": "Aston Martin Aramco F1 Team",
+      "lap": "26",
+      "time_of_day": "15:43:52",
+      "stop_number": "2",
+      "stop_duration": "33.182",
+      "total_pit_time": "1:09.868"
+    },
+    {
+      "car_no": "44",
+      "driver": "Lewis HAMILTON",
+      "team": "Scuderia Ferrari HP",
+      "lap": "28",
+      "time_of_day": "15:44:45",
+      "stop_number": "1",
+      "stop_duration": "17.741",
+      "total_pit_time": "17.741"
+    },
+    {
+      "car_no": "5",
+      "driver": "Gabriel BORTOLETO",
+      "team": "Audi Revolut F1 Team",
+      "lap": "33",
+      "time_of_day": "15:52:30",
+      "stop_number": "2",
+      "stop_duration": "22.619",
+      "total_pit_time": "41.535"
+    },
+    {
+      "car_no": "23",
+      "driver": "Alexander ALBON",
+      "team": "Atlassian Williams F1 Team",
+      "lap": "33",
+      "time_of_day": "15:53:04",
+      "stop_number": "2",
+      "stop_duration": "18.404",
+      "total_pit_time": "36.522"
+    },
+    {
+      "car_no": "55",
+      "driver": "Carlos SAINZ",
+      "team": "Atlassian Williams F1 Team",
+      "lap": "33",
+      "time_of_day": "15:53:09",
+      "stop_number": "2",
+      "stop_duration": "25.939",
+      "total_pit_time": "45.798"
+    },
+    {
+      "car_no": "30",
+      "driver": "Liam LAWSON",
+      "team": "Visa Cash App Racing Bulls F1 Team",
+      "lap": "33",
+      "time_of_day": "15:53:16",
+      "stop_number": "2",
+      "stop_duration": "18.190",
+      "total_pit_time": "37.302"
+    },
+    {
+      "car_no": "1",
+      "driver": "Lando NORRIS",
+      "team": "McLaren Mastercard F1 Team",
+      "lap": "34",
+      "time_of_day": "15:53:48",
+      "stop_number": "2",
+      "stop_duration": "17.649",
+      "total_pit_time": "35.915"
+    },
+    {
+      "car_no": "18",
+      "driver": "Lance STROLL",
+      "team": "Aston Martin Aramco F1 Team",
+      "lap": "34",
+      "time_of_day": "15:56:24",
+      "stop_number": "3",
+      "stop_duration": "18:01.553",
+      "total_pit_time": "19:11.421"
+    },
+    {
+      "car_no": "3",
+      "driver": "Max VERSTAPPEN",
+      "team": "Oracle Red Bull Racing",
+      "lap": "41",
+      "time_of_day": "16:03:37",
+      "stop_number": "2",
+      "stop_duration": "18.078",
+      "total_pit_time": "37.148"
+    },
+    {
+      "car_no": "11",
+      "driver": "Sergio PEREZ",
+      "team": "Cadillac Formula 1 Team",
+      "lap": "43",
+      "time_of_day": "16:08:53",
+      "stop_number": "2",
+      "stop_duration": "18.951",
+      "total_pit_time": "40.322"
+    },
+    {
+      "car_no": "55",
+      "driver": "Carlos SAINZ",
+      "team": "Atlassian Williams F1 Team",
+      "lap": "45",
+      "time_of_day": "16:10:48",
+      "stop_number": "3",
+      "stop_duration": "34.615",
+      "total_pit_time": "1:20.413"
+    },
+    {
+      "car_no": "43",
+      "driver": "Franco COLAPINTO",
+      "team": "BWT Alpine F1 Team",
+      "lap": "46",
+      "time_of_day": "16:12:15",
+      "stop_number": "2",
+      "stop_duration": "18.561",
+      "total_pit_time": "46.294"
+    },
+    {
+      "car_no": "18",
+      "driver": "Lance STROLL",
+      "team": "Aston Martin Aramco F1 Team",
+      "lap": "39",
+      "time_of_day": "16:21:43",
+      "stop_number": "4",
+      "stop_duration": "22.469",
+      "total_pit_time": "19:33.890"
+    }
+  ]
+}

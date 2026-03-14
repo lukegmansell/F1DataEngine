@@ -1,0 +1,30 @@
+{
+  "session": "Press Conferences",
+  "processed_files": 3,
+  "items": [
+    {
+      "source_file": "f1-2026-australian-grand-prix-friday-press-conference-transcript.html",
+      "source_type": "html",
+      "text_file": "f1_2026_australian_grand_prix_friday_press_conference_transcript.txt",
+      "normalized_json": "f1_2026_australian_grand_prix_friday_press_conference_transcript_normalized.json",
+      "title": "F1 - 2026 Australian Grand Prix - Friday Press Conference Transcript | Federation Internationale de l'Automobile",
+      "article_title": "F1 - 2026 Australian Grand Prix - Friday Press Conference Transcript"
+    },
+    {
+      "source_file": "f1-2026-australian-grand-prix-post-qualifying-press-conference-transcript.html",
+      "source_type": "html",
+      "text_file": "f1_2026_australian_grand_prix_post_qualifying_press_conference_transcript.txt",
+      "normalized_json": "f1_2026_australian_grand_prix_post_qualifying_press_conference_transcript_normalized.json",
+      "title": "F1 - 2026 Australian Grand Prix Post-Qualifying Press Conference Transcript | Federation Internationale de l'Automobile",
+      "article_title": "F1 - 2026 Australian Grand Prix Post-Qualifying Press Conference Transcript"
+    },
+    {
+      "source_file": "f1-2026-australian-grand-prix-thursday-press-conference-transcript.html",
+      "source_type": "html",
+      "text_file": "f1_2026_australian_grand_prix_thursday_press_conference_transcript.txt",
+      "normalized_json": "f1_2026_australian_grand_prix_thursday_press_conference_transcript_normalized.json",
+      "title": "F1 - 2026 Australian Grand Prix - Thursday Press Conference Transcript | Federation Internationale de l'Automobile",
+      "article_title": "F1 - 2026 Australian Grand Prix - Thursday Press Conference Transcript"
+    }
+  ]
+}

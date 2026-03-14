@@ -1,0 +1,25 @@
+{
+  "season": 2026,
+  "round": 2,
+  "event_name": "Chinese Grand Prix",
+  "folder_name": "02 - 2026 Chinese GP",
+  "circuit": "Shanghai",
+  "country": "China",
+  "weekend_format": "sprint",
+  "sessions_run": [
+    "Free Practice 1",
+    "Sprint Qualifying",
+    "Sprint",
+    "Qualifying",
+    "Race"
+  ],
+  "supporting_material": [
+    "Grand prix Preview",
+    "Media Kit - 2026 Chinese Grand Prix.pdf",
+    "Press Conference Schedule",
+    "Thursday Press Conference",
+    "Friday Press Conference",
+    "Post Sprint-Race Conference"
+  ],
+  "notes": "Synced from the FIA Event & Timing Information page. Source: https://www.fia.com/events/fia-formula-one-world-championship/season-2026/grand-prix-china/eventtiming-information"
+}

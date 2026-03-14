@@ -1,0 +1,151 @@
+{
+  "session": "Sprint",
+  "processed_files": 13,
+  "items": [
+    {
+      "source_file": "2026_02_chn_f1_s0_timing_constructorschampionship_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 2,
+      "text_file": "2026_02_chn_f1_s0_timing_constructorschampionship_v01.txt",
+      "raw_table_count": 1,
+      "raw_tables_json": "2026_02_chn_f1_s0_timing_constructorschampionship_v01_tables.json",
+      "raw_rows_csv": "2026_02_chn_f1_s0_timing_constructorschampionship_v01_rows.csv",
+      "manifest_file": "2026_02_chn_f1_s0_timing_constructorschampionship_v01.json"
+    },
+    {
+      "source_file": "2026_02_chn_f1_s0_timing_driverschampionship_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 2,
+      "text_file": "2026_02_chn_f1_s0_timing_driverschampionship_v01.txt",
+      "raw_table_count": 2,
+      "raw_tables_json": "2026_02_chn_f1_s0_timing_driverschampionship_v01_tables.json",
+      "raw_rows_csv": "2026_02_chn_f1_s0_timing_driverschampionship_v01_rows.csv",
+      "manifest_file": "2026_02_chn_f1_s0_timing_driverschampionship_v01.json"
+    },
+    {
+      "source_file": "2026_02_chn_f1_s0_timing_sprintbestsectortimes_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 1,
+      "text_file": "2026_02_chn_f1_s0_timing_sprintbestsectortimes_v01.txt",
+      "raw_table_count": 3,
+      "raw_tables_json": "2026_02_chn_f1_s0_timing_sprintbestsectortimes_v01_tables.json",
+      "raw_rows_csv": "2026_02_chn_f1_s0_timing_sprintbestsectortimes_v01_rows.csv",
+      "normalized_json": "2026_02_chn_f1_s0_timing_sprintbestsectortimes_v01_normalized.json",
+      "normalized_kind": "best_sector_times",
+      "normalized_csv": "2026_02_chn_f1_s0_timing_sprintbestsectortimes_v01_normalized.csv",
+      "manifest_file": "2026_02_chn_f1_s0_timing_sprintbestsectortimes_v01.json"
+    },
+    {
+      "source_file": "2026_02_chn_f1_s0_timing_sprintfastestlaps_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 1,
+      "text_file": "2026_02_chn_f1_s0_timing_sprintfastestlaps_v01.txt",
+      "raw_table_count": 1,
+      "raw_tables_json": "2026_02_chn_f1_s0_timing_sprintfastestlaps_v01_tables.json",
+      "raw_rows_csv": "2026_02_chn_f1_s0_timing_sprintfastestlaps_v01_rows.csv",
+      "normalized_json": "2026_02_chn_f1_s0_timing_sprintfastestlaps_v01_normalized.json",
+      "normalized_kind": "fastest_laps",
+      "normalized_csv": "2026_02_chn_f1_s0_timing_sprintfastestlaps_v01_normalized.csv",
+      "manifest_file": "2026_02_chn_f1_s0_timing_sprintfastestlaps_v01.json"
+    },
+    {
+      "source_file": "2026_02_chn_f1_s0_timing_sprinthistorychart_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 4,
+      "text_file": "2026_02_chn_f1_s0_timing_sprinthistorychart_v01.txt",
+      "raw_table_count": 19,
+      "raw_tables_json": "2026_02_chn_f1_s0_timing_sprinthistorychart_v01_tables.json",
+      "raw_rows_csv": "2026_02_chn_f1_s0_timing_sprinthistorychart_v01_rows.csv",
+      "manifest_file": "2026_02_chn_f1_s0_timing_sprinthistorychart_v01.json"
+    },
+    {
+      "source_file": "2026_02_chn_f1_s0_timing_sprintlapanalysis_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 3,
+      "text_file": "2026_02_chn_f1_s0_timing_sprintlapanalysis_v01.txt",
+      "raw_table_count": 44,
+      "raw_tables_json": "2026_02_chn_f1_s0_timing_sprintlapanalysis_v01_tables.json",
+      "raw_rows_csv": "2026_02_chn_f1_s0_timing_sprintlapanalysis_v01_rows.csv",
+      "manifest_file": "2026_02_chn_f1_s0_timing_sprintlapanalysis_v01.json"
+    },
+    {
+      "source_file": "2026_02_chn_f1_s0_timing_sprintlapanalysis_v01_0.pdf",
+      "source_type": "pdf",
+      "page_count": 3,
+      "text_file": "2026_02_chn_f1_s0_timing_sprintlapanalysis_v01_0.txt",
+      "raw_table_count": 44,
+      "raw_tables_json": "2026_02_chn_f1_s0_timing_sprintlapanalysis_v01_0_tables.json",
+      "raw_rows_csv": "2026_02_chn_f1_s0_timing_sprintlapanalysis_v01_0_rows.csv",
+      "manifest_file": "2026_02_chn_f1_s0_timing_sprintlapanalysis_v01_0.json"
+    },
+    {
+      "source_file": "2026_02_chn_f1_s0_timing_sprintlapchart_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 2,
+      "text_file": "2026_02_chn_f1_s0_timing_sprintlapchart_v01.txt",
+      "raw_table_count": 4,
+      "raw_tables_json": "2026_02_chn_f1_s0_timing_sprintlapchart_v01_tables.json",
+      "raw_rows_csv": "2026_02_chn_f1_s0_timing_sprintlapchart_v01_rows.csv",
+      "manifest_file": "2026_02_chn_f1_s0_timing_sprintlapchart_v01.json"
+    },
+    {
+      "source_file": "2026_02_chn_f1_s0_timing_sprintpitstopsummary_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 1,
+      "text_file": "2026_02_chn_f1_s0_timing_sprintpitstopsummary_v01.txt",
+      "raw_table_count": 1,
+      "raw_tables_json": "2026_02_chn_f1_s0_timing_sprintpitstopsummary_v01_tables.json",
+      "raw_rows_csv": "2026_02_chn_f1_s0_timing_sprintpitstopsummary_v01_rows.csv",
+      "normalized_json": "2026_02_chn_f1_s0_timing_sprintpitstopsummary_v01_normalized.json",
+      "normalized_kind": "pit_stop_summary",
+      "normalized_csv": "2026_02_chn_f1_s0_timing_sprintpitstopsummary_v01_normalized.csv",
+      "manifest_file": "2026_02_chn_f1_s0_timing_sprintpitstopsummary_v01.json"
+    },
+    {
+      "source_file": "2026_02_chn_f1_s0_timing_sprintprovisionalclassification_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 1,
+      "text_file": "2026_02_chn_f1_s0_timing_sprintprovisionalclassification_v01.txt",
+      "raw_table_count": 4,
+      "raw_tables_json": "2026_02_chn_f1_s0_timing_sprintprovisionalclassification_v01_tables.json",
+      "raw_rows_csv": "2026_02_chn_f1_s0_timing_sprintprovisionalclassification_v01_rows.csv",
+      "normalized_json": "2026_02_chn_f1_s0_timing_sprintprovisionalclassification_v01_normalized.json",
+      "normalized_kind": "session_classification",
+      "normalized_csv": "2026_02_chn_f1_s0_timing_sprintprovisionalclassification_v01_normalized.csv",
+      "manifest_file": "2026_02_chn_f1_s0_timing_sprintprovisionalclassification_v01.json"
+    },
+    {
+      "source_file": "2026_02_chn_f1_s0_timing_sprintracecontrolmessages_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 1,
+      "text_file": "2026_02_chn_f1_s0_timing_sprintracecontrolmessages_v01.txt",
+      "raw_table_count": 1,
+      "raw_tables_json": "2026_02_chn_f1_s0_timing_sprintracecontrolmessages_v01_tables.json",
+      "raw_rows_csv": "2026_02_chn_f1_s0_timing_sprintracecontrolmessages_v01_rows.csv",
+      "normalized_json": "2026_02_chn_f1_s0_timing_sprintracecontrolmessages_v01_normalized.json",
+      "normalized_kind": "race_control_messages",
+      "normalized_csv": "2026_02_chn_f1_s0_timing_sprintracecontrolmessages_v01_normalized.csv",
+      "manifest_file": "2026_02_chn_f1_s0_timing_sprintracecontrolmessages_v01.json"
+    },
+    {
+      "source_file": "2026_02_chn_f1_s0_timing_sprintsectoranalysis_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 11,
+      "text_file": "2026_02_chn_f1_s0_timing_sprintsectoranalysis_v01.txt",
+      "raw_table_count": 22,
+      "raw_tables_json": "2026_02_chn_f1_s0_timing_sprintsectoranalysis_v01_tables.json",
+      "raw_rows_csv": "2026_02_chn_f1_s0_timing_sprintsectoranalysis_v01_rows.csv",
+      "manifest_file": "2026_02_chn_f1_s0_timing_sprintsectoranalysis_v01.json"
+    },
+    {
+      "source_file": "2026_02_chn_f1_s0_timing_sprintweatherreport_v01.pdf",
+      "source_type": "pdf",
+      "page_count": 1,
+      "text_file": "2026_02_chn_f1_s0_timing_sprintweatherreport_v01.txt",
+      "raw_table_count": 0,
+      "normalized_json": "2026_02_chn_f1_s0_timing_sprintweatherreport_v01_normalized.json",
+      "normalized_kind": "weather_report",
+      "manifest_file": "2026_02_chn_f1_s0_timing_sprintweatherreport_v01.json"
+    }
+  ]
+}

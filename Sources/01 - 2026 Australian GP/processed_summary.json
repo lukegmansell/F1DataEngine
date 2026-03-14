@@ -1,0 +1,37 @@
+{
+  "weekend": "01 - 2026 Australian GP",
+  "sessions": {
+    "Weekend": {
+      "raw_files": 2,
+      "processed_items": 2
+    },
+    "Free Practice 1": {
+      "raw_files": 8,
+      "processed_items": 8
+    },
+    "Free Practice 2": {
+      "raw_files": 8,
+      "processed_items": 8
+    },
+    "Free Practice 3": {
+      "raw_files": 8,
+      "processed_items": 8
+    },
+    "Qualifying": {
+      "raw_files": 8,
+      "processed_items": 8
+    },
+    "Race": {
+      "raw_files": 12,
+      "processed_items": 12
+    },
+    "FIA Communications": {
+      "raw_files": 1,
+      "processed_items": 1
+    },
+    "Press Conferences": {
+      "raw_files": 3,
+      "processed_items": 3
+    }
+  }
+}

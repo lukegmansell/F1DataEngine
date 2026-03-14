@@ -1,0 +1,24 @@
+{
+  "session": "Weekend",
+  "processed_files": 2,
+  "items": [
+    {
+      "source_file": "f1-2026-chinese-grand-prix-preview.html",
+      "source_type": "html",
+      "text_file": "f1_2026_chinese_grand_prix_preview.txt",
+      "normalized_json": "f1_2026_chinese_grand_prix_preview_normalized.json",
+      "title": "F1 - 2026 Chinese Grand Prix Preview | Federation Internationale de l'Automobile",
+      "article_title": "F1 - 2026 Chinese Grand Prix Preview"
+    },
+    {
+      "source_file": "media_kit-formula_1_heineken_chinese_grand_prix_2026.pdf",
+      "source_type": "pdf",
+      "page_count": 25,
+      "text_file": "media_kit-formula_1_heineken_chinese_grand_prix_2026.txt",
+      "raw_table_count": 5,
+      "raw_tables_json": "media_kit-formula_1_heineken_chinese_grand_prix_2026_tables.json",
+      "raw_rows_csv": "media_kit-formula_1_heineken_chinese_grand_prix_2026_rows.csv",
+      "manifest_file": "media_kit-formula_1_heineken_chinese_grand_prix_2026.json"
+    }
+  ]
+}

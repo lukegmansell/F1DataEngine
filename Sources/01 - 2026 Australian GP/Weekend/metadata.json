@@ -1,0 +1,25 @@
+{
+  "season": 2026,
+  "round": 1,
+  "event_name": "Australian Grand Prix",
+  "folder_name": "01 - 2026 Australian GP",
+  "circuit": "Albert Park Grand Prix Circuit",
+  "country": "Australia",
+  "weekend_format": "standard",
+  "sessions_run": [
+    "Free Practice 1",
+    "Free Practice 2",
+    "Free Practice 3",
+    "Qualifying",
+    "Race"
+  ],
+  "supporting_material": [
+    "Media Kit",
+    "Press Conference Schedule",
+    "Grand Prix Preview",
+    "Thursday Press Conference Transcript",
+    "Friday Press Conference Transcript",
+    "Post Qualifying Press Conference Transcript"
+  ],
+  "notes": "Australian Grand Prix files were organized from the FIA Event and Timing Information page."
+}

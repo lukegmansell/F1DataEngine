@@ -1,0 +1,9 @@
+{
+  "source_file": "2026_01_aus_f1_q0_timing_qualifyingsessionweatherreport_v01.pdf",
+  "source_type": "pdf",
+  "page_count": 1,
+  "text_file": "2026_01_aus_f1_q0_timing_qualifyingsessionweatherreport_v01.txt",
+  "raw_table_count": 0,
+  "normalized_json": "2026_01_aus_f1_q0_timing_qualifyingsessionweatherreport_v01_normalized.json",
+  "normalized_kind": "weather_report"
+}

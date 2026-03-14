@@ -1,0 +1,14 @@
+{
+  "kind": "weather_report",
+  "report_title": "Weather Report - Saturday 14 March 2026",
+  "air_pressure_max_mbar": "1026.8",
+  "air_pressure_min_mbar": "1026.4",
+  "wind_speed_max_ms": "7.1",
+  "wind_speed_min_ms": "2.8",
+  "humidity_max_pct": "50.7",
+  "humidity_min_pct": "43.5",
+  "air_temp_max_c": "15.7",
+  "air_temp_min_c": "14.9",
+  "track_temp_max_c": "23",
+  "track_temp_min_c": "13"
+}

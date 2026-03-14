@@ -1,0 +1,101 @@
+{
+  "session": "Free Practice 2",
+  "processed_files": 8,
+  "items": [
+    {
+      "source_file": "2026_01_aus_f1_p2_timing_secondpracticesessionbestsectortimes_v01_0.pdf",
+      "source_type": "pdf",
+      "page_count": 1,
+      "text_file": "2026_01_aus_f1_p2_timing_secondpracticesessionbestsectortimes_v01_0.txt",
+      "raw_table_count": 3,
+      "raw_tables_json": "2026_01_aus_f1_p2_timing_secondpracticesessionbestsectortimes_v01_0_tables.json",
+      "raw_rows_csv": "2026_01_aus_f1_p2_timing_secondpracticesessionbestsectortimes_v01_0_rows.csv",
+      "normalized_json": "2026_01_aus_f1_p2_timing_secondpracticesessionbestsectortimes_v01_0_normalized.json",
+      "normalized_kind": "best_sector_times",
+      "normalized_csv": "2026_01_aus_f1_p2_timing_secondpracticesessionbestsectortimes_v01_0_normalized.csv",
+      "manifest_file": "2026_01_aus_f1_p2_timing_secondpracticesessionbestsectortimes_v01_0.json"
+    },
+    {
+      "source_file": "2026_01_aus_f1_p2_timing_secondpracticesessionclassification_v01_0.pdf",
+      "source_type": "pdf",
+      "page_count": 1,
+      "text_file": "2026_01_aus_f1_p2_timing_secondpracticesessionclassification_v01_0.txt",
+      "raw_table_count": 1,
+      "raw_tables_json": "2026_01_aus_f1_p2_timing_secondpracticesessionclassification_v01_0_tables.json",
+      "raw_rows_csv": "2026_01_aus_f1_p2_timing_secondpracticesessionclassification_v01_0_rows.csv",
+      "normalized_json": "2026_01_aus_f1_p2_timing_secondpracticesessionclassification_v01_0_normalized.json",
+      "normalized_kind": "session_classification",
+      "normalized_csv": "2026_01_aus_f1_p2_timing_secondpracticesessionclassification_v01_0_normalized.csv",
+      "manifest_file": "2026_01_aus_f1_p2_timing_secondpracticesessionclassification_v01_0.json"
+    },
+    {
+      "source_file": "2026_01_aus_f1_p2_timing_secondpracticesessionlaptimes_v01_0.pdf",
+      "source_type": "pdf",
+      "page_count": 4,
+      "text_file": "2026_01_aus_f1_p2_timing_secondpracticesessionlaptimes_v01_0.txt",
+      "raw_table_count": 44,
+      "raw_tables_json": "2026_01_aus_f1_p2_timing_secondpracticesessionlaptimes_v01_0_tables.json",
+      "raw_rows_csv": "2026_01_aus_f1_p2_timing_secondpracticesessionlaptimes_v01_0_rows.csv",
+      "manifest_file": "2026_01_aus_f1_p2_timing_secondpracticesessionlaptimes_v01_0.json"
+    },
+    {
+      "source_file": "2026_01_aus_f1_p2_timing_secondpracticesessionmaximumspeeds_v01_0.pdf",
+      "source_type": "pdf",
+      "page_count": 1,
+      "text_file": "2026_01_aus_f1_p2_timing_secondpracticesessionmaximumspeeds_v01_0.txt",
+      "raw_table_count": 4,
+      "raw_tables_json": "2026_01_aus_f1_p2_timing_secondpracticesessionmaximumspeeds_v01_0_tables.json",
+      "raw_rows_csv": "2026_01_aus_f1_p2_timing_secondpracticesessionmaximumspeeds_v01_0_rows.csv",
+      "normalized_json": "2026_01_aus_f1_p2_timing_secondpracticesessionmaximumspeeds_v01_0_normalized.json",
+      "normalized_kind": "maximum_speeds",
+      "normalized_csv": "2026_01_aus_f1_p2_timing_secondpracticesessionmaximumspeeds_v01_0_normalized.csv",
+      "manifest_file": "2026_01_aus_f1_p2_timing_secondpracticesessionmaximumspeeds_v01_0.json"
+    },
+    {
+      "source_file": "2026_01_aus_f1_p2_timing_secondpracticesessionontrackanalysis_v01_0.pdf",
+      "source_type": "pdf",
+      "page_count": 3,
+      "text_file": "2026_01_aus_f1_p2_timing_secondpracticesessionontrackanalysis_v01_0.txt",
+      "raw_table_count": 22,
+      "raw_tables_json": "2026_01_aus_f1_p2_timing_secondpracticesessionontrackanalysis_v01_0_tables.json",
+      "raw_rows_csv": "2026_01_aus_f1_p2_timing_secondpracticesessionontrackanalysis_v01_0_rows.csv",
+      "normalized_json": "2026_01_aus_f1_p2_timing_secondpracticesessionontrackanalysis_v01_0_normalized.json",
+      "normalized_kind": "on_track_analysis",
+      "normalized_csv": "2026_01_aus_f1_p2_timing_secondpracticesessionontrackanalysis_v01_0_normalized.csv",
+      "manifest_file": "2026_01_aus_f1_p2_timing_secondpracticesessionontrackanalysis_v01_0.json"
+    },
+    {
+      "source_file": "2026_01_aus_f1_p2_timing_secondpracticesessionracecontrolmessages_v01_0.pdf",
+      "source_type": "pdf",
+      "page_count": 1,
+      "text_file": "2026_01_aus_f1_p2_timing_secondpracticesessionracecontrolmessages_v01_0.txt",
+      "raw_table_count": 1,
+      "raw_tables_json": "2026_01_aus_f1_p2_timing_secondpracticesessionracecontrolmessages_v01_0_tables.json",
+      "raw_rows_csv": "2026_01_aus_f1_p2_timing_secondpracticesessionracecontrolmessages_v01_0_rows.csv",
+      "normalized_json": "2026_01_aus_f1_p2_timing_secondpracticesessionracecontrolmessages_v01_0_normalized.json",
+      "normalized_kind": "race_control_messages",
+      "normalized_csv": "2026_01_aus_f1_p2_timing_secondpracticesessionracecontrolmessages_v01_0_normalized.csv",
+      "manifest_file": "2026_01_aus_f1_p2_timing_secondpracticesessionracecontrolmessages_v01_0.json"
+    },
+    {
+      "source_file": "2026_01_aus_f1_p2_timing_secondpracticesessionsectoranalysis_v01_0.pdf",
+      "source_type": "pdf",
+      "page_count": 11,
+      "text_file": "2026_01_aus_f1_p2_timing_secondpracticesessionsectoranalysis_v01_0.txt",
+      "raw_table_count": 44,
+      "raw_tables_json": "2026_01_aus_f1_p2_timing_secondpracticesessionsectoranalysis_v01_0_tables.json",
+      "raw_rows_csv": "2026_01_aus_f1_p2_timing_secondpracticesessionsectoranalysis_v01_0_rows.csv",
+      "manifest_file": "2026_01_aus_f1_p2_timing_secondpracticesessionsectoranalysis_v01_0.json"
+    },
+    {
+      "source_file": "2026_01_aus_f1_p2_timing_secondpracticesessionweatherreport_v01_0.pdf",
+      "source_type": "pdf",
+      "page_count": 1,
+      "text_file": "2026_01_aus_f1_p2_timing_secondpracticesessionweatherreport_v01_0.txt",
+      "raw_table_count": 0,
+      "normalized_json": "2026_01_aus_f1_p2_timing_secondpracticesessionweatherreport_v01_0_normalized.json",
+      "normalized_kind": "weather_report",
+      "manifest_file": "2026_01_aus_f1_p2_timing_secondpracticesessionweatherreport_v01_0.json"
+    }
+  ]
+}

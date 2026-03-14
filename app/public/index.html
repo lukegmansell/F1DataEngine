@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>F1 Weekend Insights</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">FIA Timing Intelligence</p>
+          <h1>Weekend Insights Console</h1>
+        </div>
+        <div class="topbar-actions">
+          <div id="syncStatus" class="sync-status">Reading repo data</div>
+          <button id="syncLatestButton" class="sync-button" type="button">
+            Pull Latest FIA Weekend
+          </button>
+        </div>
+      </header>
+
+      <div class="layout">
+        <aside class="weekend-rail">
+          <div class="rail-header">
+            <p class="eyebrow">Season Selector</p>
+            <h2>Stored Weekends</h2>
+          </div>
+          <div id="weekendList" class="weekend-list"></div>
+        </aside>
+
+        <main class="content-area">
+          <section id="hero" class="hero"></section>
+          <section id="sessionTimeline" class="timeline"></section>
+          <section id="predictionSection" class="section-block"></section>
+          <section id="actualSection" class="section-block"></section>
+          <section id="supportSection" class="section-block"></section>
+        </main>
+      </div>
+
+      <section id="syncLog" class="sync-log hidden"></section>
+    </div>
+  </body>
+</html>

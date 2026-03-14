@@ -1,0 +1,137 @@
+{
+  "kind": "race_control_messages",
+  "rows": [
+    {
+      "time": "15:15",
+      "message": "RISK OF RAIN FOR F1 SPRINT QUALIFYING IS 0%"
+    },
+    {
+      "time": "15:16",
+      "message": "PINK HEAD PADDING MATERIAL MUST BE USED"
+    },
+    {
+      "time": "15:30",
+      "message": "GREEN LIGHT - PIT EXIT OPEN"
+    },
+    {
+      "time": "15:35",
+      "message": "CAR 18 (STR) TIME 1:38.378 DELETED - TRACK LIMITS AT TURN 9 LAP 3 15:33:33"
+    },
+    {
+      "time": "15:39",
+      "message": "CAR 5 (BOR) TIME 1:38.344 DELETED - TRACK LIMITS AT TURN 16 LAP 6 15:39:17"
+    },
+    {
+      "time": "15:41",
+      "message": "CAR 87 (BEA) TIME 1:35.160 DELETED - TRACK LIMITS AT TURN 16 LAP 7 15:41:31"
+    },
+    {
+      "time": "15:42",
+      "message": "CHEQUERED FLAG"
+    },
+    {
+      "time": "15:42",
+      "message": "FIRST CAR TO TAKE THE FLAG - CAR 10 (GAS)"
+    },
+    {
+      "time": "15:44",
+      "message": "DOUBLE YELLOW IN TRACK SECTOR 11"
+    },
+    {
+      "time": "15:44",
+      "message": "DOUBLE YELLOW IN TRACK SECTOR 19"
+    },
+    {
+      "time": "15:45",
+      "message": "FIA STEWARDS: SQ1 INCIDENT INVOLVING CARS 18 (STR), 44 (HAM), 30 (LAW), 41 (LIN), 55 (SAI) AND 23 (ALB) NOTED - FAILING TO FOLLOW"
+    },
+    {
+      "time": "15:45",
+      "message": "CLEAR IN TRACK SECTOR 11"
+    },
+    {
+      "time": "15:45",
+      "message": "FIA STEWARDS: SQ1 INCIDENT INVOLVING CARS 18 (STR), 44 (HAM), 30 (LAW), 41 (LIN), 55 (SAI) AND 23 (ALB) WILL BE INVESTIGATED AFTER"
+    },
+    {
+      "time": "15:46",
+      "message": "CLEAR IN TRACK SECTOR 19"
+    },
+    {
+      "time": "15:49",
+      "message": "GREEN LIGHT - PIT EXIT OPEN"
+    },
+    {
+      "time": "15:56",
+      "message": "TURN 1 INCIDENT INVOLVING CARS 12 (ANT) AND 1 (NOR) NOTED - IMPEDING"
+    },
+    {
+      "time": "15:58",
+      "message": "CAR 3 (VER) TIME 1:37.553 DELETED - TRACK LIMITS AT TURN 16 LAP 12 15:57:12"
+    },
+    {
+      "time": "15:58",
+      "message": "TURN 14 INCIDENT INVOLVING CARS 10 (GAS) AND 3 (VER) NOTED - IMPEDING"
+    },
+    {
+      "time": "15:59",
+      "message": "CHEQUERED FLAG"
+    },
+    {
+      "time": "15:59",
+      "message": "FIA STEWARDS: TURN 1 INCIDENT INVOLVING CARS 12 (ANT) AND 1 (NOR) WILL BE INVESTIGATED AFTER THE SESSION - IMPEDING"
+    },
+    {
+      "time": "15:59",
+      "message": "FIRST CAR TO TAKE THE FLAG - CAR 43 (COL)"
+    },
+    {
+      "time": "16:01",
+      "message": "DOUBLE YELLOW IN TRACK SECTOR 11"
+    },
+    {
+      "time": "16:01",
+      "message": "DOUBLE YELLOW IN TRACK SECTOR 19"
+    },
+    {
+      "time": "16:01",
+      "message": "FIA STEWARDS: SQ2 INCIDENT INVOLVING CARS 12 (ANT), 5 (BOR) AND 63 (RUS) NOTED - FAILING TO FOLLOW RACE DIRECTORS"
+    },
+    {
+      "time": "16:02",
+      "message": "FIA STEWARDS: SQ2 INCIDENT INVOLVING CARS 12 (ANT), 5 (BOR) AND 63 (RUS) WILL BE INVESTIGATED AFTER THE SESSION - FAILING TO"
+    },
+    {
+      "time": "16:02",
+      "message": "CLEAR IN TRACK SECTOR 11"
+    },
+    {
+      "time": "16:03",
+      "message": "CLEAR IN TRACK SECTOR 19"
+    },
+    {
+      "time": "16:04",
+      "message": "FIA STEWARDS: TURN 14 INCIDENT INVOLVING CARS 10 (GAS) AND 3 (VER) WILL BE INVESTIGATED AFTER THE SESSION - IMPEDING"
+    },
+    {
+      "time": "16:06",
+      "message": "GREEN LIGHT - PIT EXIT OPEN"
+    },
+    {
+      "time": "16:14",
+      "message": "CHEQUERED FLAG"
+    },
+    {
+      "time": "16:14",
+      "message": "FIRST CAR TO TAKE THE FLAG - CAR 44 (HAM)"
+    },
+    {
+      "time": "16:17",
+      "message": "FIA STEWARDS: SQ3 INCIDENT INVOLVING CAR 44 (HAM) NOTED - FAILING TO FOLLOW RACE DIRECTORS INSTRUCTIONS - MAXIMUM DELTA"
+    },
+    {
+      "time": "16:17",
+      "message": "FIA STEWARDS: SQ3 INCIDENT INVOLVING CAR 44 (HAM) WILL BE INVESTIGATED AFTER THE SESSION - FAILING TO FOLLOW RACE DIRECTORS"
+    }
+  ]
+}

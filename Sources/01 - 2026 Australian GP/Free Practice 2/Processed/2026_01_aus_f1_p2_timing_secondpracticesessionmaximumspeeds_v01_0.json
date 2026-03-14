@@ -1,0 +1,12 @@
+{
+  "source_file": "2026_01_aus_f1_p2_timing_secondpracticesessionmaximumspeeds_v01_0.pdf",
+  "source_type": "pdf",
+  "page_count": 1,
+  "text_file": "2026_01_aus_f1_p2_timing_secondpracticesessionmaximumspeeds_v01_0.txt",
+  "raw_table_count": 4,
+  "raw_tables_json": "2026_01_aus_f1_p2_timing_secondpracticesessionmaximumspeeds_v01_0_tables.json",
+  "raw_rows_csv": "2026_01_aus_f1_p2_timing_secondpracticesessionmaximumspeeds_v01_0_rows.csv",
+  "normalized_json": "2026_01_aus_f1_p2_timing_secondpracticesessionmaximumspeeds_v01_0_normalized.json",
+  "normalized_kind": "maximum_speeds",
+  "normalized_csv": "2026_01_aus_f1_p2_timing_secondpracticesessionmaximumspeeds_v01_0_normalized.csv"
+}

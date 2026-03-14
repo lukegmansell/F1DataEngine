@@ -1,0 +1,14 @@
+{
+  "kind": "weather_report",
+  "report_title": "Weather Report - Friday 13 March 2026",
+  "air_pressure_max_mbar": "1030.1",
+  "air_pressure_min_mbar": "1028.8",
+  "wind_speed_max_ms": "3.9",
+  "wind_speed_min_ms": "0.5",
+  "humidity_max_pct": "41.3",
+  "humidity_min_pct": "31.8",
+  "air_temp_max_c": "14.5",
+  "air_temp_min_c": "12.2",
+  "track_temp_max_c": "26.7",
+  "track_temp_min_c": "16.3"
+}

@@ -1,0 +1,12 @@
+{
+  "source_file": "2026_01_aus_f1_p2_timing_secondpracticesessionontrackanalysis_v01_0.pdf",
+  "source_type": "pdf",
+  "page_count": 3,
+  "text_file": "2026_01_aus_f1_p2_timing_secondpracticesessionontrackanalysis_v01_0.txt",
+  "raw_table_count": 22,
+  "raw_tables_json": "2026_01_aus_f1_p2_timing_secondpracticesessionontrackanalysis_v01_0_tables.json",
+  "raw_rows_csv": "2026_01_aus_f1_p2_timing_secondpracticesessionontrackanalysis_v01_0_rows.csv",
+  "normalized_json": "2026_01_aus_f1_p2_timing_secondpracticesessionontrackanalysis_v01_0_normalized.json",
+  "normalized_kind": "on_track_analysis",
+  "normalized_csv": "2026_01_aus_f1_p2_timing_secondpracticesessionontrackanalysis_v01_0_normalized.csv"
+}
