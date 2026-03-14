@@ -3,5 +3,6 @@
 
 app/node_modules/
 output/**/node_modules/
+output/**/.npm-cache/
 
 *.log
